@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" preserveAspectRatio="xMidYMid slice">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A1626"/><stop offset="1" stop-color="#06101d"/></linearGradient>
+<linearGradient id="ac" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00A5DF"/><stop offset="1" stop-color="#0064B1"/></linearGradient>
+<radialGradient id="gl" cx="50%" cy="0%" r="80%"><stop offset="0" stop-color="#00A5DF" stop-opacity=".35"/><stop offset="1" stop-color="#00A5DF" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#ffffff" stroke-opacity=".05"/></pattern></defs>
+<rect width="1200" height="600" fill="url(#bg)"/><rect width="1200" height="600" fill="url(#grid)"/><rect width="1200" height="600" fill="url(#gl)"/>
+<g transform="translate(340,150)"><rect x="0" y="0" width="520" height="300" rx="28" fill="url(#ac)" fill-opacity=".9"/><rect x="0" y="0" width="520" height="300" rx="28" fill="#ffffff" fill-opacity=".06"/><rect x="40" y="210" width="120" height="46" rx="10" fill="#ffffff" fill-opacity=".35"/><circle cx="430" cy="70" r="26" fill="#ffffff" fill-opacity=".5"/><g fill="none" stroke="#ffffff" stroke-opacity=".55" stroke-width="5"><path d="M470 60a40 40 0 0 1 0 56"/><path d="M492 44a72 72 0 0 1 0 88"/></g><text x="40" y="80" font-family="Rubik" font-size="30" font-weight="800" fill="#ffffff">Smart Pass</text></g></svg>

@@ -1,0 +1,25 @@
+# GIN Real Estate (GRE)
+
+> Socio PropTech que convierte interés inmobiliario en citas, visitas y apartados reales, combinando inteligencia artificial, experiencias digitales y producción audiovisual. Operamos el Sistema de Activación Inmobiliaria de punta a punta: Origen → Definición → Conversión.
+
+## Qué hacemos
+- AGENTIX IA: CX inmobiliario operado por un enjambre de agentes de IA. Responde en menos de 5 minutos, 24/7, en voz, WhatsApp, Instagram, Messenger, Facebook y Maps. Califica, agenda y da seguimiento.
+- Producción audiovisual: video de venta, spots, avance de obra, recorridos, presentador IA.
+- Experiencias y tecnología: páginas de ultra conversión, Smart Pass, simuladores de apartado y financiero, recorridos y maquetas virtuales.
+- Showroom VR Next-Gen: sets 3D inmersivos sin foros físicos.
+- Inteligencia: investigación de mercado, competencia y neuromarketing.
+
+## Para quién
+Desarrolladores inmobiliarios, brokers y comercializadoras en México (Mérida, CDMX, Monterrey, Tulum, Riviera Maya) y Estados Unidos (Orlando).
+
+## Páginas
+- Cómo funciona: https://ginrealestate.mx/como-funciona
+- AGENTIX IA: https://ginrealestate.mx/agentix-ia
+- Membresías: https://ginrealestate.mx/membresias
+- Casos: https://ginrealestate.mx/casos
+- Demo de Activación: https://ginrealestate.mx/demo
+- Diagnóstico gratis: https://ginrealestate.mx/diagnostico
+
+## Contacto
+- Sitio: https://ginrealestate.mx
+- WhatsApp y correo disponibles en el sitio.

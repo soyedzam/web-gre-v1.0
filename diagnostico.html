@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Diagnóstico de Activación · GIN Real Estate</title>
+<meta name="description" content="Diagnóstico de Activación de GRE: responde 8 preguntas en 2 minutos y obtén tu puntaje 0–100 con las 3 fugas que más te cuestan citas, visitas y apartados — y cómo cerrarlas." />
+<meta name="theme-color" content="#05070d" />
+<meta name="robots" content="index,follow" />
+<link rel="canonical" href="https://ginrealestate.mx/diagnostico" /><!-- [VALIDAR dominio] -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Diagnóstico de Activación · GIN Real Estate" />
+<meta property="og:description" content="2 minutos. Tu puntaje 0–100 y las 3 fugas que más te cuestan citas. Gratis." />
+<meta property="og:url" content="https://ginrealestate.mx/diagnostico" />
+<meta property="og:image" content="https://ginrealestate.mx/assets/og-default.jpg" /><!-- [VALIDAR] -->
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="assets/favicon.png" type="image/png" /><link rel="apple-touch-icon" href="assets/apple-touch-icon.png"/><link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png"/><link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png"/><link rel="manifest" href="manifest.webmanifest"/><!-- [VALIDAR] -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800&family=Fira+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="assets/gre.css"/><link rel="stylesheet" href="assets/gre-motion.css"/>
+<style>
+/* === TOKENS COMPARTIDOS (idénticos al Home) === */
+:root{
+  --bg:#05070d; --bg-2:#0a0f1a; --surface:#0d1726; --surface-2:#11233e;
+  --line:rgba(0,165,223,.16); --line-soft:rgba(227,224,230,.08);
+  --primary:#0064B1; --accent:#00A5DF; --accent-2:#46d3ff; --light:#e3e0e5;
+  --text:#dde7f2; --muted:#90a4c2; --success:#27e2a4; --warn:#ff647d; --warn-2:#ff9f43; --warn-3:#ffd24d;
+  --glow:0 0 40px rgba(0,165,223,.35); --radius:18px; --radius-lg:26px;
+  --maxw:760px; --font-head:'Rubik',system-ui,sans-serif; --font-body:'Fira Sans',system-ui,sans-serif;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+html{-webkit-text-size-adjust:100%}
+body{font-family:var(--font-body);background:var(--bg);color:var(--text);line-height:1.6;font-weight:300;
+  overflow-x:hidden;font-size:16px;-webkit-font-smoothing:antialiased;min-height:100dvh;display:flex;flex-direction:column}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px;width:100%}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--font-head);font-weight:600;
+  font-size:1rem;padding:15px 26px;border-radius:999px;cursor:pointer;border:1px solid transparent;
+  transition:transform .25s var(--ease),box-shadow .25s var(--ease);min-height:48px}
+.btn-ghost:hover{border-color:var(--accent)}
+/* atmósfera */
+.bg-mesh{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.bg-mesh::before{content:"";position:absolute;width:60vw;height:60vw;top:-20vw;right:-14vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(0,165,223,.18),transparent 62%);filter:blur(20px)}
+.bg-mesh::after{content:"";position:absolute;width:54vw;height:54vw;bottom:-24vw;left:-18vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(0,100,177,.16),transparent 60%);filter:blur(20px)}
+/* header slim */
+header{position:sticky;top:0;z-index:50;background:rgba(5,7,13,.8);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line-soft);padding-top:env(safe-area-inset-top)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:66px}
+.brand{display:flex;align-items:center;gap:10px}
+.logo-mark{height:34px;width:auto;object-fit:contain}
+.brand b{font-family:var(--font-head);font-weight:700;color:#fff;font-size:1rem}
+.brand b .ac{color:var(--accent)}
+.nav .btn{padding:10px 18px;font-size:.88rem;min-height:40px}
+main{flex:1;display:flex;align-items:center;padding:48px 0}
+.card{background:linear-gradient(180deg,var(--surface),var(--bg-2));border:1px solid var(--line);
+  border-radius:var(--radius-lg);padding:clamp(26px,5vw,46px);box-shadow:0 30px 80px rgba(0,0,0,.5);width:100%}
+/* pantallas */
+.screen{display:none;animation:fade .5s var(--ease)}
+.screen.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+/* intro */
+.intro h1{font-size:clamp(2rem,5vw,3rem);margin:14px 0 16px}
+.intro .lede{color:var(--muted);font-size:1.08rem;max-width:52ch}
+.badges{display:flex;gap:10px;flex-wrap:wrap;margin:26px 0 30px}
+.badges span{font-family:var(--font-head);font-weight:500;font-size:.82rem;color:var(--text);
+  background:rgba(0,165,223,.07);border:1px solid var(--line);padding:9px 15px;border-radius:999px;display:flex;align-items:center;gap:8px}
+.badges span::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--success);box-shadow:0 0 10px var(--success)}
+/* progreso */
+.prog-wrap{display:flex;align-items:center;gap:14px;margin-bottom:30px}
+.prog{flex:1;height:7px;background:rgba(227,224,230,.08);border-radius:999px;overflow:hidden}
+.prog .bar{height:100%;width:0;background:linear-gradient(90deg,var(--primary),var(--accent));border-radius:999px;transition:width .5s var(--ease)}
+.prog-num{font-family:var(--font-head);font-weight:600;font-size:.82rem;color:var(--muted);white-space:nowrap}
+/* pregunta */
+.q-label{font-family:var(--font-head);font-weight:600;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+.q-title{font-size:clamp(1.4rem,3vw,1.95rem);margin-bottom:24px}
+.opts{display:flex;flex-direction:column;gap:12px}
+.opt{display:flex;align-items:center;gap:14px;text-align:left;background:rgba(227,224,230,.03);border:1px solid var(--line-soft);
+  border-radius:14px;padding:18px 20px;cursor:pointer;transition:.22s var(--ease);font-size:1.02rem;color:var(--text);font-family:var(--font-body);width:100%;min-height:56px}
+.opt:hover{border-color:var(--accent);background:rgba(0,165,223,.07);transform:translateX(4px)}
+.opt .tick{flex:0 0 auto;width:24px;height:24px;border-radius:50%;border:2px solid var(--line);transition:.2s;position:relative}
+.opt.sel{border-color:var(--accent);background:rgba(0,165,223,.12)}
+.opt.sel .tick{border-color:var(--accent);background:var(--accent)}
+.opt.sel .tick::after{content:"";position:absolute;left:7px;top:3px;width:6px;height:11px;border-right:2px solid #012;border-bottom:2px solid #012;transform:rotate(42deg)}
+.q-back{margin-top:24px;background:none;border:none;color:var(--muted);font-family:var(--font-head);font-weight:500;cursor:pointer;padding:8px 0;display:inline-flex;align-items:center;gap:6px}
+.q-back:hover{color:#fff}
+/* gate */
+.gate h2{font-size:clamp(1.6rem,3.4vw,2.3rem);margin:12px 0 10px}
+.gate .score-tease{display:inline-flex;align-items:center;gap:10px;font-family:var(--font-head);font-weight:600;
+  color:var(--success);background:rgba(39,226,164,.1);border:1px solid rgba(39,226,164,.25);padding:9px 16px;border-radius:999px;margin-bottom:8px}
+.gate p.sub{color:var(--muted);margin-bottom:24px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label{font-size:.82rem;color:var(--muted);font-family:var(--font-head);font-weight:500}
+.field input,.field select{background:rgba(5,7,13,.6);border:1px solid var(--line);border-radius:12px;
+  padding:14px 16px;color:#fff;font-family:var(--font-body);font-size:16px;min-height:48px;width:100%}
+.field input::placeholder{color:#5d7592}
+.field select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);background-position:calc(100% - 20px) 21px,calc(100% - 15px) 21px;background-size:5px 5px,5px 5px;background-repeat:no-repeat}
+.consent{display:flex;gap:11px;align-items:flex-start;font-size:.84rem;color:var(--muted);margin-top:16px}
+.consent input{margin-top:3px;width:18px;height:18px;flex:0 0 auto;accent-color:var(--accent)}
+.gate .btn{margin-top:22px}
+.gate .micro{text-align:center;font-size:.76rem;color:var(--muted);margin-top:14px}
+/* resultado */
+.result{text-align:center}
+.gauge{position:relative;width:220px;height:220px;margin:6px auto 8px}
+.gauge svg{transform:rotate(-90deg)}
+.gauge .track{fill:none;stroke:rgba(227,224,230,.08);stroke-width:16}
+.gauge .fill{fill:none;stroke:var(--accent);stroke-width:16;stroke-linecap:round;stroke-dasharray:534;stroke-dashoffset:534;transition:stroke-dashoffset 1.4s var(--ease),stroke 1.4s}
+.gauge .val{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.gauge .val b{font-family:var(--font-head);font-weight:800;font-size:3.4rem;color:#fff;line-height:1}
+.gauge .val small{color:var(--muted);font-size:.8rem}
+.level{font-family:var(--font-head);font-weight:700;font-size:1.3rem;letter-spacing:.04em;margin:4px 0 6px}
+.result .rdesc{color:var(--muted);max-width:46ch;margin:0 auto 30px}
+.fugas{text-align:left;margin:0 auto 28px;display:flex;flex-direction:column;gap:14px}
+.fuga{background:rgba(255,100,125,.05);border:1px solid var(--line-soft);border-left:3px solid var(--warn);border-radius:14px;padding:18px 20px}
+.fuga .ft{font-family:var(--font-head);font-weight:600;color:#fff;display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.fuga .ft .sc{color:var(--warn);font-size:.85rem;font-weight:600;flex:0 0 auto}
+.fuga .sol{font-size:.92rem;color:var(--text);margin-top:8px;padding-top:10px;border-top:1px solid var(--line-soft)}
+.fuga .sol b{color:var(--accent);font-family:var(--font-head);font-weight:600}
+.result-ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.sent{color:var(--success);font-size:.86rem;margin-top:18px;display:flex;align-items:center;gap:8px;justify-content:center}
+footer{border-top:1px solid var(--line-soft);padding:24px 0;text-align:center;color:var(--muted);font-size:.8rem}
+footer a{color:var(--muted)}
+@media (max-width:560px){ .fields{grid-template-columns:1fr} .gauge .val b{font-size:2.8rem} }
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<div class="bg-mesh"></div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html" aria-label="GIN Real Estate — inicio">
+      <svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true" role="img" aria-label="GIN Real Estate"><path d="M54.29 81.49 C48.83 80.41 42.80 77.28 38.93 73.52 C35.47 70.15 35.09 69.32 36.79 68.78 C37.38 68.59 39.73 67.23 42.00 65.74 L46.13 63.05 L47.71 64.71 C52.01 69.23 60.12 70.86 66.45 68.48 C70.17 67.07 74.12 63.73 75.69 60.64 C76.28 59.49 76.76 58.42 76.76 58.26 C76.76 58.09 73.23 57.96 68.93 57.96 C62.87 57.96 61.17 57.80 61.37 57.26 C61.52 56.87 62.23 54.49 62.96 51.97 C63.96 48.45 64.54 47.31 65.38 47.10 C65.99 46.95 71.86 46.90 78.42 46.98 L90.35 47.14 L90.51 50.83 C91.00 61.97 84.00 73.73 73.91 78.71 C71.42 79.94 68.03 81.06 65.36 81.54 C60.06 82.48 59.28 82.48 54.29 81.49 Z M22.60 65.03 C17.93 61.91 9.00 48.51 10.82 47.36 C11.24 47.10 11.78 46.88 12.03 46.87 C12.28 46.87 14.82 45.24 17.67 43.25 C26.36 37.19 31.55 35.46 36.78 36.87 C38.58 37.35 40.14 38.44 42.64 40.95 C45.80 44.12 51.85 53.01 51.75 54.33 C51.69 55.07 37.88 64.22 34.60 65.69 C32.99 66.41 30.89 66.81 28.70 66.82 C25.77 66.83 24.92 66.58 22.60 65.03 Z M75.40 41.93 C74.11 39.43 69.74 35.92 66.30 34.62 C60.45 32.42 51.79 34.00 48.24 37.93 C47.66 38.57 46.95 39.10 46.66 39.10 C46.37 39.10 45.02 38.11 43.65 36.91 C42.28 35.70 40.06 34.30 38.71 33.78 C37.36 33.27 36.26 32.68 36.26 32.48 C36.26 31.66 41.20 27.38 44.31 25.52 C57.65 17.52 75.64 20.94 84.38 33.15 L86.18 35.66 L81.50 39.60 C78.93 41.76 76.69 43.53 76.53 43.53 C76.36 43.53 75.86 42.81 75.40 41.93 Z" fill="#fff" fill-rule="evenodd"/></svg>
+      <b><span class="ac">Gin</span>real estate</b>
+    </a>
+    <a class="btn btn-primary" href="demo.html" data-cta="engine_nav_demo">Agenda tu Demo</a>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <div class="card">
+
+      <!-- ===== INTRO ===== -->
+      <section class="screen intro active" id="s-intro" aria-label="Inicio del diagnóstico">
+        <p class="eyebrow">Diagnóstico de Activación</p>
+        <h1>¿Tu desarrollo está listo para convertir interés en apartados?</h1>
+        <p class="lede">Responde 8 preguntas y descubre tu puntaje de activación 0–100, más las <b style="color:#fff;font-weight:600">3 fugas</b> que hoy te están costando citas y visitas —y cómo cerrarlas.</p>
+        <div class="badges"><span>2 minutos</span><span>Gratis</span><span>Resultado inmediato</span></div>
+        <button class="btn btn-primary" id="startBtn" data-cta="engine_start">Iniciar mi diagnóstico</button>
+        <p class="micro muted" style="margin-top:14px;font-size:.78rem">Sin compromiso · tu diagnóstico llega también a tu correo.</p>
+      </section>
+
+      <!-- ===== QUIZ ===== -->
+      <section class="screen quiz" id="s-quiz" aria-label="Preguntas">
+        <div class="prog-wrap">
+          <div class="prog"><div class="bar" id="progBar"></div></div>
+          <span class="prog-num" id="progNum">1 / 8</span>
+        </div>
+        <p class="q-label" id="qLabel"></p>
+        <h2 class="q-title" id="qTitle"></h2>
+        <div class="opts" id="opts" role="radiogroup" aria-label="Opciones"></div>
+        <button class="q-back" id="backBtn" type="button">← Anterior</button>
+      </section>
+
+      <!-- ===== GATE ===== -->
+      <section class="screen gate" id="s-gate" aria-label="Recibe tu diagnóstico">
+        <span class="score-tease">✓ Tu puntaje ya está calculado</span>
+        <h2>Tu diagnóstico está listo. ¿A dónde te lo enviamos?</h2>
+        <p class="sub">Es <b style="color:#fff;font-weight:600">tuyo</b>: ingresa tus datos y verás tu resultado al instante —y te mandamos una copia a tu correo para que no lo pierdas.</p>
+        <form id="gateForm" novalidate>
+          <div class="fields">
+            <div class="field"><label for="g-name">Nombre</label><input id="g-name" name="name" required placeholder="Tu nombre" /></div>
+            <div class="field"><label for="g-email">Correo (aquí llega tu diagnóstico)</label><input id="g-email" name="email" type="email" required placeholder="tu@correo.com" inputmode="email" /></div>
+            <div class="field"><label for="g-phone">WhatsApp</label><input id="g-phone" name="phone" type="tel" placeholder="+52 ..." inputmode="tel" /></div>
+            <div class="field"><label for="g-company">Empresa / proyecto</label><input id="g-company" name="company" placeholder="Nombre del desarrollo" /></div>
+            <div class="field"><label for="g-role">Tu rol</label>
+              <select id="g-role" name="role" required>
+                <option value="" selected disabled>Selecciona…</option>
+                <option>Desarrollador inmobiliario</option>
+                <option>Broker Master</option>
+                <option>Inmobiliaria</option>
+                <option>Otro</option>
+              </select>
+            </div>
+            <div class="field"><label for="g-city">Ciudad</label><input id="g-city" name="city" placeholder="Mérida, CDMX, Tulum…" /></div>
+          </div>
+          <label class="consent"><input type="checkbox" name="consent" required /><span>Acepto el <a href="aviso-de-privacidad.html">aviso de privacidad</a> (LFPDPPP) y que GRE me contacte sobre mi diagnóstico.</span></label>
+          <label class="consent"><input type="checkbox" name="radar_optin" /><span>Quiero el <b style="color:#fff;font-weight:600">Radar de Inteligencia GRE</b>: inteligencia inmobiliaria que muy pocos ven a tiempo. Solo por correo, baja cuando quiera.</span></label>
+          <!-- hidden -->
+          <input type="hidden" name="score" /><input type="hidden" name="level" /><input type="hidden" name="top_fugas" />
+          <input type="hidden" name="source" value="engine_gate" /><input type="hidden" name="list" value="radar_gre" />
+          <input type="hidden" name="utm_source" /><input type="hidden" name="utm_medium" /><input type="hidden" name="utm_campaign" />
+          <input type="hidden" name="page_url" /><input type="hidden" name="referrer" />
+          <button class="btn btn-primary btn-block" type="submit" data-cta="engine_gate_submit">Ver mi puntaje ahora →</button>
+          <p class="micro">🔒 Tus datos están seguros. Nada de spam.</p>
+        </form>
+      </section>
+
+      <!-- ===== RESULTADO ===== -->
+      <section class="screen result" id="s-result" aria-label="Tu resultado">
+        <p class="eyebrow">Tu puntaje de activación</p>
+        <div class="gauge">
+          <svg width="220" height="220" viewBox="0 0 200 200" aria-hidden="true">
+            <circle class="track" cx="100" cy="100" r="85"></circle>
+            <circle class="fill" id="gaugeFill" cx="100" cy="100" r="85"></circle>
+          </svg>
+          <div class="val"><b id="gaugeNum">0</b><small>de 100</small></div>
+        </div>
+        <div class="level" id="levelTxt"></div>
+        <p class="rdesc" id="resultDesc"></p>
+        <h3 style="text-align:left;font-size:1.05rem;margin-bottom:14px;color:var(--accent)">Tus 3 fugas prioritarias</h3>
+        <div class="fugas" id="fugasList"></div>
+        <div class="result-ctas">
+          <a class="btn btn-primary" href="demo.html" data-cta="engine_result_demo">Agenda tu Demo de Activación</a>
+          <a class="btn btn-ghost" id="resWa" href="#" data-cta="engine_result_whatsapp">Hablar por WhatsApp</a>
+        </div>
+        <p class="sent">✓ Enviamos una copia a tu correo.</p>
+      </section>
+
+    </div>
+  </div>
+</main>
+
+<style id="tb-css">
+.tb-sec{padding:clamp(40px,5vw,72px) 0;border-top:1px solid rgba(255,255,255,.06)}
+.tb-wrap{max-width:1120px;margin:0 auto;padding:0 24px;text-align:center}
+.tb-kick{font-family:'Rubik',sans-serif;font-size:.74rem;letter-spacing:.24em;text-transform:uppercase;color:#00A5DF;font-weight:700;margin:0}
+.tb-sec h2{font-family:'Rubik',sans-serif;font-weight:800;color:#fff;font-size:clamp(1.35rem,2.6vw,2rem);margin:10px 0 8px;line-height:1.14}
+.tb-sub{color:#9fb3c8;max-width:66ch;margin:0 auto 30px;font-size:1rem;line-height:1.5}
+.tb-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+@media(max-width:880px){.tb-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.tb-grid{grid-template-columns:1fr}}
+.tb-badge{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;min-height:120px;padding:22px 16px;border-radius:16px;background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.10);transition:transform .25s,border-color .25s,box-shadow .25s;overflow:hidden}
+.tb-badge::before{content:"";position:absolute;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(0,165,223,.22),transparent 62%);left:var(--mx,-200px);top:var(--my,-200px);transform:translate(-50%,-50%);opacity:0;transition:opacity .3s;pointer-events:none}
+.tb-badge:hover{transform:translateY(-4px);border-color:rgba(0,165,223,.5);box-shadow:0 16px 40px rgba(0,0,0,.4)}
+.tb-badge:hover::before{opacity:1}
+.tb-logo{height:34px;width:auto;max-width:130px;object-fit:contain;position:relative;z-index:1}
+.tb-role{font-family:'Fira Sans',sans-serif;color:#8aa0b8;font-size:.74rem;letter-spacing:.05em;position:relative;z-index:1}
+</style>
+<section class="tb-sec"><div class="tb-wrap">
+<!-- [VALIDAR] reemplazar SVG por badges oficiales (mismos nombres en assets/badges/); confirmar tier de cada programa -->
+<p class="tb-kick reveal">Respaldo &amp; certificaciones</p>
+<h2 class="reveal">Certificados por las plataformas l&iacute;deres del mundo.</h2>
+<p class="tb-sub reveal">Certificaciones oficiales de las plataformas que mueven la inversi&oacute;n publicitaria del mundo — y el stack de IA m&aacute;s avanzado de la industria operando detr&aacute;s.</p>
+<div class="tb-grid reveal">
+<div class="tb-badge"><img class="tb-logo" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNTAgNDAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR29vZ2xlIj48ZyBmb250LWZhbWlseT0iQXJpYWwsSGVsdmV0aWNhLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMzYiIGZvbnQtd2VpZ2h0PSI1MDAiIGxldHRlci1zcGFjaW5nPSItMS41Ij48dGV4dCB5PSIzMiI+PHRzcGFuIHg9IjIiIGZpbGw9IiM0Mjg1RjQiPkc8L3RzcGFuPjx0c3BhbiBmaWxsPSIjRUE0MzM1Ij5vPC90c3Bhbj48dHNwYW4gZmlsbD0iI0ZCQkMwNSI+bzwvdHNwYW4+PHRzcGFuIGZpbGw9IiM0Mjg1RjQiPmc8L3RzcGFuPjx0c3BhbiBmaWxsPSIjMzRBODUzIj5sPC90c3Bhbj48dHNwYW4gZmlsbD0iI0VBNDMzNSI+ZTwvdHNwYW4+PC90ZXh0PjwvZz48L3N2Zz4=" alt="Google Partner" loading="lazy" onerror="this.style.display='none'"><span class="tb-role">Partner</span></div>
+<div class="tb-badge"><img class="tb-logo" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNTAgNDAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR29vZ2xlIj48ZyBmb250LWZhbWlseT0iQXJpYWwsSGVsdmV0aWNhLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMzYiIGZvbnQtd2VpZ2h0PSI1MDAiIGxldHRlci1zcGFjaW5nPSItMS41Ij48dGV4dCB5PSIzMiI+PHRzcGFuIHg9IjIiIGZpbGw9IiM0Mjg1RjQiPkc8L3RzcGFuPjx0c3BhbiBmaWxsPSIjRUE0MzM1Ij5vPC90c3Bhbj48dHNwYW4gZmlsbD0iI0ZCQkMwNSI+bzwvdHNwYW4+PHRzcGFuIGZpbGw9IiM0Mjg1RjQiPmc8L3RzcGFuPjx0c3BhbiBmaWxsPSIjMzRBODUzIj5sPC90c3Bhbj48dHNwYW4gZmlsbD0iI0VBNDMzNSI+ZTwvdHNwYW4+PC90ZXh0PjwvZz48L3N2Zz4=" alt="Google Developer" loading="lazy" onerror="this.style.display='none'"><span class="tb-role">Developer</span></div>
+<div class="tb-badge"><img class="tb-logo" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNTAgNDQiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iTWV0YSI+PHBhdGggZD0iTTcgMzEgQzcgMTcgMTUgMTQgMjEgMjEgQzI2IDI3IDMwIDMzIDM3IDMzIEM0NiAzMyA1MCAyMiA1NSAxNSBDNTkgMTAgNjYgMTAgNzAgMTUgQzc1IDIxIDc1IDI4IDc1IDMxIiBmaWxsPSJub25lIiBzdHJva2U9IiMwMDY0RTAiIHN0cm9rZS13aWR0aD0iNy41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48dGV4dCB4PSI4MyIgeT0iMzQiIGZvbnQtZmFtaWx5PSJBcmlhbCxIZWx2ZXRpY2Esc2Fucy1zZXJpZiIgZm9udC1zaXplPSIzMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzAwNjRFMCI+TWV0YTwvdGV4dD48L3N2Zz4=" alt="Meta Business Partner" loading="lazy" onerror="this.style.display='none'"><span class="tb-role">Business Partner</span></div>
+<div class="tb-badge"><img class="tb-logo" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMTAgNDQiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iRmFjZWJvb2siPjxjaXJjbGUgY3g9IjIyIiBjeT0iMjIiIHI9IjIwIiBmaWxsPSIjMDg2NkZGIi8+PHBhdGggZD0iTTI0LjcgMzVWMjMuNmgzLjhsLjYtNC41aC00LjR2LTIuOGMwLTEuMy40LTIuMiAyLjItMi4yaDIuM1YxMGMtLjQgMC0xLjgtLjItMy40LS4yLTMuNCAwLTUuNyAyLjEtNS43IDUuOXYzLjNIMTZ2NC41aDMuOVYzNXoiIGZpbGw9IiNmZmYiLz48dGV4dCB4PSI1MCIgeT0iMzMiIGZvbnQtZmFtaWx5PSJBcmlhbCxIZWx2ZXRpY2Esc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyOSIgZm9udC13ZWlnaHQ9IjcwMCIgbGV0dGVyLXNwYWNpbmc9Ii0xIiBmaWxsPSIjMDg2NkZGIj5mYWNlYm9vazwvdGV4dD48L3N2Zz4=" alt="Facebook Developer" loading="lazy" onerror="this.style.display='none'"><span class="tb-role">Developer</span></div>
+<div class="tb-badge"><img class="tb-logo" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgNTYiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iQW1hem9uIFdlYiBTZXJ2aWNlcyI+PHRleHQgeD0iNiIgeT0iMzAiIGZvbnQtZmFtaWx5PSJBcmlhbCxIZWx2ZXRpY2Esc2Fucy1zZXJpZiIgZm9udC1zaXplPSIzMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiIgbGV0dGVyLXNwYWNpbmc9IjEiPmF3czwvdGV4dD48cGF0aCBkPSJNOSA0MSBDMzEgNTEgNjEgNTEgODMgNDEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0ZGOTkwMCIgc3Ryb2tlLXdpZHRoPSI0LjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik03NSAzNSBsMTAgNiAtOCA3IiBmaWxsPSJub25lIiBzdHJva2U9IiNGRjk5MDAiIHN0cm9rZS13aWR0aD0iNC41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4=" alt="Amazon Web Services Partner" loading="lazy" onerror="this.style.display='none'"><span class="tb-role">Partner</span></div>
+<div class="tb-badge"><img class="tb-logo" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNTIgMzQiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iTlZJRElBIj48ZyBmaWxsPSIjNzZCOTAwIj48cGF0aCBkPSJNNCA2IEMxNSAzIDI3IDYgMzEgMTYgQzI2IDEyIDE2IDEyIDExIDE5IEM5IDE0IDYgOSA0IDYgWiBNMTQgMTIgQzE5IDExIDI0IDEzIDI2IDE3IEMyMiAxNSAxNyAxNiAxNSAxOSBDMTQgMTYgMTQgMTMgMTQgMTIgWiIvPjx0ZXh0IHg9IjQwIiB5PSIyNyIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjI0IiBmb250LXdlaWdodD0iODAwIiBsZXR0ZXItc3BhY2luZz0iMC41Ij5OVklESUE8L3RleHQ+PC9nPjwvc3ZnPg==" alt="NVIDIA Partner" loading="lazy" onerror="this.style.display='none'"><span class="tb-role">Partner</span></div>
+<div class="tb-badge"><img class="tb-logo" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzggNDAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iQ2hhdEdQVCI+PGcgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjMuNCIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48cGF0aCBkPSJNMjAgN2E5IDkgMCAwIDEgOSA5djhhOSA5IDAgMCAxLTkgOSA5IDkgMCAwIDEtOS05di04YTkgOSAwIDAgMSA5LTl6IiB0cmFuc2Zvcm09InJvdGF0ZSgwIDIwIDIwKSIvPjxwYXRoIGQ9Ik05IDE0bDExIDYgMTEtNk05IDI2bDExLTZNMzEgMjZsLTExLTYiIC8+PC9nPjx0ZXh0IHg9IjQ0IiB5PSIzMCIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj5DaGF0R1BUPC90ZXh0Pjwvc3ZnPg==" alt="ChatGPT" loading="lazy" onerror="this.style.display='none'"><span class="tb-role">AI Stack</span></div>
+<div class="tb-badge"><img class="tb-logo" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxOTYgNDAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iQW50aHJvcGljIj48ZyBmaWxsPSIjRDk3NzU3Ij48cGF0aCBkPSJNMTQgOCBMMjYgMzIgSDE5LjUgTDE3IDI2LjUgSDkgTDYuNSAzMiBIMCBaIE0xMyAxNC41IEwxMC41IDIxIEgxNS41IFoiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIsMCkiLz48cGF0aCBkPSJNMjIgOCBIMjkgTDQxIDMyIEgzNCBaIi8+PC9nPjx0ZXh0IHg9IjUwIiB5PSIzMCIgZm9udC1mYW1pbHk9Ikdlb3JnaWEsc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiNmZmZmZmYiIGxldHRlci1zcGFjaW5nPSIuNSI+QW50aHJvcGljPC90ZXh0Pjwvc3ZnPg==" alt="Anthropic" loading="lazy" onerror="this.style.display='none'"><span class="tb-role">AI Stack</span></div>
+<div class="tb-badge"><img class="tb-logo" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjggNDAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VtaW5pIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImdnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjNDc5NkUzIi8+PHN0b3Agb2Zmc2V0PSIuNSIgc3RvcC1jb2xvcj0iIzkxNzdDNyIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI0Q2Njc4RSIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxwYXRoIGQ9Ik0yMCAyIEMyMSAxMiAyOCAxOSAzOCAyMCBDMjggMjEgMjEgMjggMjAgMzggQzE5IDI4IDEyIDIxIDIgMjAgQzEyIDE5IDE5IDEyIDIwIDIgWiIgZmlsbD0idXJsKCNnZykiLz48dGV4dCB4PSI0OCIgeT0iMzAiIGZvbnQtZmFtaWx5PSJBcmlhbCxIZWx2ZXRpY2Esc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNiIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iI2ZmZmZmZiI+R2VtaW5pPC90ZXh0Pjwvc3ZnPg==" alt="Google Gemini" loading="lazy" onerror="this.style.display='none'"><span class="tb-role">AI Stack</span></div>
+</div></div></section>
+<script>(function(){document.querySelectorAll('.tb-badge').forEach(function(b){b.addEventListener('pointermove',function(e){var r=b.getBoundingClientRect();b.style.setProperty('--mx',(e.clientX-r.left)+'px');b.style.setProperty('--my',(e.clientY-r.top)+'px')})})})();</script>
+<footer>
+  <div class="wrap">© <span id="yr"></span> GIN Real Estate · <a href="index.html">Inicio</a> · <a href="aviso-de-privacidad.html">Aviso de Privacidad</a></div>
+</footer>
+
+<script>
+/* ===================== CONFIG ===================== */
+var CRM_WEBHOOK_URL='PEGA_AQUI_TU_WEBHOOK_GHL'; /* [VALIDAR] Inbound Webhook GoHighLevel */
+var WA_NUMBER='5215575091151'; /* [VALIDAR] número WhatsApp */
+var GA4_ID='G-XXXXXXX'; /* [VALIDAR] */
+function track(n,p){try{if(window.gtag)gtag('event',n,p||{});}catch(e){}}
+
+/* ===================== PREGUNTAS (8 fugas) =====================
+   Cada pregunta diagnostica una dimensión real de conversión inmobiliaria.
+   El puntaje global = promedio de las 8 dimensiones (0–100).
+   Las 3 dimensiones más bajas = las 3 fugas que se revelan. */
+var Q=[
+ {key:'vel',label:'Velocidad de respuesta',q:'Cuando llega un nuevo lead, ¿en cuánto tiempo lo contactan?',
+  sol:'<b>AGENTIX IA</b> responde en menos de 5 minutos, 24/7. El primero que contesta es el que agenda la visita.',
+  opts:[{t:'Más de 24 horas, o no siempre respondemos',s:0},{t:'Entre 1 y 4 horas',s:50},{t:'En menos de 1 hora',s:80},{t:'En minutos, a cualquier hora',s:100}]},
+ {key:'omni',label:'Atención omnicanal',q:'¿En cuántos canales atiendes y con qué cobertura?',
+  sol:'<b>AGENTIX IA</b> cubre 6 canales 24/7: voz, WhatsApp, Instagram, Messenger, Facebook y Google Maps.',
+  opts:[{t:'Un solo canal, en horario de oficina',s:0},{t:'2–3 canales, horario de oficina',s:45},{t:'Varios canales, sin cobertura 24/7',s:70},{t:'Todos los canales, 24/7',s:100}]},
+ {key:'pagina',label:'Activo de conversión',q:'¿Tienes una página diseñada para convertir en cita o visita?',
+  sol:'Diseñamos <b>páginas de ultra conversión + Smart Pass</b> enfocadas 100% a la cita y la visita.',
+  opts:[{t:'No, uso redes o WhatsApp directo',s:0},{t:'Tengo sitio, pero no enfocado a convertir',s:40},{t:'Tengo landing, sin pruebas A/B',s:70},{t:'Landing de ultra conversión optimizada',s:100}]},
+ {key:'claridad',label:'Claridad del proyecto',q:'¿Tu proyecto se entiende y se desea en los primeros segundos?',
+  sol:'Con <b>producción audiovisual + experiencias</b> hacemos que el proyecto se entienda y se desee en segundos.',
+  opts:[{t:'Cuesta explicar de qué trata',s:0},{t:'Se entiende, pero no emociona',s:50},{t:'Se entiende y gusta',s:75},{t:'Se entiende y se desea en segundos',s:100}]},
+ {key:'seguimiento',label:'Seguimiento / nurturing',q:'Después del primer contacto, ¿hay seguimiento estructurado?',
+  sol:'Montamos <b>secuencias automatizadas</b> + nurturing operado por AGENTIX IA. El 80% de los leads ya no se enfría.',
+  opts:[{t:'Sin seguimiento estructurado',s:0},{t:'Manual e inconsistente',s:40},{t:'Tenemos secuencias básicas',s:70},{t:'Seguimiento automatizado multicanal',s:100}]},
+ {key:'calif',label:'Calificación y agenda',q:'¿Cómo conviertes el interés en citas agendadas?',
+  sol:'<b>AGENTIX IA</b> califica y agenda solo; tu equipo recibe citas listas, no leads fríos.',
+  opts:[{t:'Los leads llegan crudos al equipo',s:0},{t:'Calificamos a mano, lento',s:45},{t:'Hay proceso, pero no agenda solo',s:70},{t:'Se califica y agenda automáticamente',s:100}]},
+ {key:'medicion',label:'Medición a conversión',q:'¿Qué mides para saber si tu marketing funciona?',
+  sol:'Te damos un <b>tablero a cita, visita y apartado</b>. Dejas de medir vanidad y empiezas a medir negocio.',
+  opts:[{t:'Likes y seguidores',s:0},{t:'Leads y mensajes',s:50},{t:'Costo por lead',s:75},{t:'Citas, visitas y apartados',s:100}]},
+ {key:'audiovisual',label:'Producción que vende',q:'¿Tu contenido explica y emociona, o solo "se ve bonito"?',
+  sol:'<b>Producción que vende</b>: video de venta, avance de obra, recorridos y presentador IA que aceleran la decisión.',
+  opts:[{t:'Contenido genérico o casi nada',s:0},{t:'Bonito, pero sin estrategia',s:45},{t:'Buen contenido, esporádico',s:70},{t:'Explica, emociona y vende',s:100}]}
+];
+
+var BANDS=[
+ {min:0,max:25,name:'CRÍTICO',color:'var(--warn)',desc:'Tu sistema de activación tiene fugas graves: estás invirtiendo en atraer interés que se pierde antes de convertir. La buena noticia: hay un techo enorme por desbloquear.'},
+ {min:26,max:50,name:'BÁSICO',color:'var(--warn-2)',desc:'Tienes fundamentos, pero débiles. Cada semana se te escapan citas por falta de velocidad, seguimiento o claridad. Con los ajustes correctos, el salto es rápido.'},
+ {min:51,max:70,name:'MEDIO',color:'var(--warn-3)',desc:'Vas por buen camino: hay base. Ahora toca optimizar los puntos débiles para que el interés se convierta de forma consistente en visitas y apartados.'},
+ {min:71,max:85,name:'SÓLIDO',color:'var(--accent)',desc:'Tu activación funciona. Estás en posición de escalar: pulir las últimas fugas puede traducirse directamente en más apartados sin más inversión en pauta.'},
+ {min:86,max:100,name:'ELITE',color:'var(--success)',desc:'Operas como una máquina de activación. El foco ahora es dominar tu categoría y sostener la ventaja frente a la competencia.'}
+];
+
+/* ===================== ESTADO ===================== */
+var idx=0, answers=new Array(Q.length).fill(null);
+var elQuiz=document.getElementById('s-quiz'), elIntro=document.getElementById('s-intro'),
+    elGate=document.getElementById('s-gate'), elResult=document.getElementById('s-result');
+function show(el){document.querySelectorAll('.screen').forEach(function(s){s.classList.remove('active');});el.classList.add('active');window.scrollTo({top:0,behavior:'smooth'});}
+
+/* capturar UTM/referrer */
+(function(){var p=new URLSearchParams(location.search);['utm_source','utm_medium','utm_campaign'].forEach(function(k){var f=document.querySelector('input[name="'+k+'"]');if(f)f.value=p.get(k)||'';});var pu=document.querySelector('input[name="page_url"]');if(pu)pu.value=location.href;var rf=document.querySelector('input[name="referrer"]');if(rf)rf.value=document.referrer||'';})();
+
+/* iniciar */
+document.getElementById('startBtn').addEventListener('click',function(){track('engine_started',{});show(elQuiz);render();});
+
+/* render pregunta */
+function render(){
+  var q=Q[idx];
+  document.getElementById('qLabel').textContent='Fuga '+(idx+1)+' · '+q.label;
+  document.getElementById('qTitle').textContent=q.q;
+  document.getElementById('progBar').style.width=((idx)/Q.length*100)+'%';
+  document.getElementById('progNum').textContent=(idx+1)+' / '+Q.length;
+  var box=document.getElementById('opts');box.innerHTML='';
+  q.opts.forEach(function(o,i){
+    var b=document.createElement('button');b.type='button';b.className='opt'+(answers[idx]===i?' sel':'');
+    b.setAttribute('role','radio');b.setAttribute('aria-checked',answers[idx]===i);
+    b.innerHTML='<span class="tick"></span><span>'+o.t+'</span>';
+    b.addEventListener('click',function(){answers[idx]=i;document.querySelectorAll('#opts .opt').forEach(function(x){x.classList.remove('sel');x.setAttribute('aria-checked','false');});b.classList.add('sel');b.setAttribute('aria-checked','true');setTimeout(next,260);});
+    box.appendChild(b);
+  });
+  document.getElementById('backBtn').style.visibility=idx===0?'hidden':'visible';
+}
+function next(){ if(idx<Q.length-1){idx++;render();} else { toGate(); } }
+document.getElementById('backBtn').addEventListener('click',function(){if(idx>0){idx--;render();}});
+
+/* ir al gate */
+function toGate(){document.getElementById('progBar').style.width='100%';show(elGate);}
+
+/* scoring */
+function computeScore(){var sum=0;answers.forEach(function(ai,qi){sum+=Q[qi].opts[ai!=null?ai:0].s;});return Math.round(sum/Q.length);}
+function band(sc){for(var i=0;i<BANDS.length;i++){if(sc>=BANDS[i].min&&sc<=BANDS[i].max)return BANDS[i];}return BANDS[0];}
+function lowestThree(){
+  var arr=Q.map(function(q,qi){return {q:q,score:q.opts[answers[qi]!=null?answers[qi]:0].s};});
+  arr.sort(function(a,b){return a.score-b.score;});
+  return arr.slice(0,3);
+}
+
+/* submit gate -> resultado */
+document.getElementById('gateForm').addEventListener('submit',function(ev){
+  ev.preventDefault();var f=ev.target;
+  if(!f.name.value.trim()){f.name.focus();return;}
+  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.email.value.trim())){f.email.focus();return;}
+  if(!f.role.value){f.role.focus();return;}
+  if(!f.consent.checked){f.consent.focus();return;}
+  var sc=computeScore(),bd=band(sc),low=lowestThree();
+  f.score.value=sc;f.level.value=bd.name;f.top_fugas.value=low.map(function(x){return x.q.key;}).join(',');
+  var data={};new FormData(f).forEach(function(v,k){data[k]=v;});
+  data.consent='true';data.radar_optin=f.radar_optin.checked?'true':'false';
+  if(CRM_WEBHOOK_URL.indexOf('PEGA_AQUI')===-1){fetch(CRM_WEBHOOK_URL,{method:'POST',mode:'no-cors',body:new URLSearchParams(data)});}
+  track('lead_submit',{score:sc,level:bd.name,role:f.role.value});
+  track('assessment_completed',{score:sc,level:bd.name});
+  if(f.radar_optin.checked)track('radar_subscribe',{list:'radar_gre',channel:'email',location:'engine_gate'});
+  renderResult(sc,bd,low);
+});
+
+/* render resultado */
+function renderResult(sc,bd,low){
+  show(elResult);
+  document.getElementById('levelTxt').textContent='Nivel: '+bd.name;
+  document.getElementById('levelTxt').style.color=bd.color;
+  document.getElementById('resultDesc').textContent=bd.desc;
+  var C=2*Math.PI*85;
+  var fill=document.getElementById('gaugeFill');fill.style.stroke=bd.color;
+  /* animar gauge + número */
+  setTimeout(function(){fill.style.strokeDashoffset=(C*(1-sc/100)).toFixed(1);},120);
+  var n=document.getElementById('gaugeNum'),t=0,step=Math.max(1,Math.ceil(sc/45));
+  var iv=setInterval(function(){t+=step;if(t>=sc){t=sc;clearInterval(iv);}n.textContent=t;},26);
+  var box=document.getElementById('fugasList');box.innerHTML='';
+  low.forEach(function(x){
+    var d=document.createElement('div');d.className='fuga';
+    d.innerHTML='<div class="ft"><span>'+x.q.label+'</span><span class="sc">'+x.score+'/100</span></div><div class="sol"><b>Cómo lo resuelve GRE:</b> '+x.q.sol+'</div>';
+    box.appendChild(d);
+  });
+  var msg=encodeURIComponent('Hola GRE, hice el Diagnóstico de Activación y saqué '+sc+'/100 ('+bd.name+'). Quiero cerrar mis fugas.');
+  document.getElementById('resWa').href='https://wa.me/'+WA_NUMBER+'?text='+msg;
+}
+
+/* CTA tracking + año */
+document.querySelectorAll('[data-cta]').forEach(function(el){el.addEventListener('click',function(){var id=el.getAttribute('data-cta');track('cta_click',{cta_id:id});if(id&&id.indexOf('whatsapp')>-1)track('whatsapp_click',{location:id});});});
+document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+<script>if("serviceWorker" in navigator){addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){});});}</script><script src="assets/gre-wa.js"></script><script src="assets/gre-motion.js" defer></script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://ginrealestate.mx/"},{"@type":"ListItem","position":2,"name":"Diagnóstico de Activación","item":"https://ginrealestate.mx/diagnostico.html"}]}</script>
+</body>
+</html>

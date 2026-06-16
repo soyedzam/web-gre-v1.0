@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Membresías · Impulso, Crecimiento y Escala | GIN Real Estate</title>
+<meta name="description" content="Membresías GRE para cada etapa de tu proyecto: Impulso, Crecimiento y Escala —y AGENTIX IA como capa de conversión. Migra de nivel sin rehacer nada. Cotización calificada según tu desarrollo." />
+<meta name="theme-color" content="#05070d" />
+<link rel="canonical" href="https://ginrealestate.mx/membresias" /><!-- [VALIDAR dominio] -->
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="es_MX" />
+<meta property="og:site_name" content="GIN Real Estate" />
+<meta property="og:title" content="Membresías · Impulso, Crecimiento y Escala | GIN Real Estate" />
+<meta property="og:description" content="Una membresía para cada etapa. Sin rehacer nada al subir de nivel. + AGENTIX IA integrable." />
+<meta property="og:url" content="https://ginrealestate.mx/membresias" />
+<meta property="og:image" content="https://ginrealestate.mx/assets/og-default.jpg" /><!-- [VALIDAR] -->
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="assets/favicon.png" type="image/png" /><link rel="apple-touch-icon" href="assets/apple-touch-icon.png"/><link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png"/><link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png"/><link rel="manifest" href="manifest.webmanifest"/><!-- [VALIDAR] -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800&family=Fira+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="assets/gre.css"/><link rel="stylesheet" href="assets/gre-motion.css"/>
+<style>
+:root{
+  --bg:#05070d; --bg-2:#0a0f1a; --surface:#0d1726; --surface-2:#11233e;
+  --line:rgba(0,165,223,.16); --line-soft:rgba(227,224,230,.08);
+  --primary:#0064B1; --accent:#00A5DF; --accent-2:#46d3ff; --light:#e3e0e5;
+  --text:#dde7f2; --muted:#90a4c2; --success:#27e2a4; --warn:#ff647d;
+  --glow:0 0 40px rgba(0,165,223,.35); --radius:18px; --radius-lg:26px;
+  --maxw:1180px; --font-head:'Rubik',system-ui,sans-serif; --font-body:'Fira Sans',system-ui,sans-serif; --ease:cubic-bezier(.22,1,.36,1);
+}
+.sec{padding:clamp(56px,8vw,104px) 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--font-head);font-weight:600;font-size:1rem;padding:15px 26px;border-radius:999px;cursor:pointer;border:1px solid transparent;transition:transform .25s var(--ease),box-shadow .25s var(--ease);min-height:48px}
+.brand .wm b{font-weight:700;font-size:1.06rem;color:#fff}
+.navlinks > a,.navlinks > a:visited{font-family:var(--font-head);font-weight:500;font-size:.93rem;color:var(--text);padding:10px 14px;border-radius:10px}
+.navlinks > a:hover{color:#fff;background:rgba(0,165,223,.08)}
+.navlinks > a.cur{color:var(--accent)}
+.hero{padding:34px 0 10px;position:relative;text-align:center}
+.hero h1{font-size:clamp(2.1rem,5vw,3.5rem);font-weight:800;max-width:18ch;margin:14px auto 0}
+.hero .lede{font-size:clamp(1.02rem,1.5vw,1.18rem);color:var(--muted);max-width:54ch;margin:20px auto 0}
+/* escalera */
+.ladder{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;margin:34px 0 0}
+.ladder .st{font-family:var(--font-head);font-weight:600;font-size:.86rem;color:var(--text);background:rgba(0,165,223,.06);border:1px solid var(--line);padding:9px 16px;border-radius:999px}
+.ladder .st.cx{color:#012;background:var(--accent);border-color:var(--accent)}
+.ladder .ar{color:var(--accent);font-weight:700}
+.sec-head{max-width:720px;margin-bottom:42px}
+.sec-head h2{font-size:clamp(1.8rem,3.4vw,2.6rem);margin:14px 0 14px}
+/* tiers */
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
+.tier{background:var(--surface);border:1px solid var(--line-soft);border-radius:var(--radius-lg);padding:32px 26px;position:relative;display:flex;flex-direction:column}
+.tier.feat{border-color:var(--accent);background:linear-gradient(180deg,rgba(0,100,177,.18),var(--surface));box-shadow:0 24px 60px rgba(0,0,0,.4);transform:scale(1.035);z-index:2}
+.tier .badge{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--accent);color:#012;font-family:var(--font-head);font-weight:700;font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;padding:6px 16px;border-radius:999px;white-space:nowrap}
+.tier h3{font-size:1.5rem;margin-bottom:4px}
+.tier .obj{color:var(--accent-2);font-family:var(--font-head);font-weight:500;font-size:.84rem;margin-bottom:6px}
+.tier .for{color:var(--muted);font-size:.86rem;min-height:42px}
+.tier .price{font-family:var(--font-head);font-weight:800;font-size:1.5rem;color:#fff;margin:18px 0 2px}
+.tier .price small{display:block;font-size:.78rem;color:var(--muted);font-weight:400;margin-top:4px}
+.tier ul{list-style:none;margin:18px 0 24px;flex:1}
+.tier li{font-size:.9rem;color:var(--text);padding:8px 0 8px 26px;position:relative;border-bottom:1px solid var(--line-soft)}
+.tier li::before{content:"";position:absolute;left:0;top:13px;width:13px;height:7px;border-left:2px solid var(--accent);border-bottom:2px solid var(--accent);transform:rotate(-45deg)}
+.tier li.dim{color:var(--muted)}
+.tier li.dim::before{border-color:var(--muted)}
+/* AGENTIX add-on */
+.addon{background:linear-gradient(135deg,var(--surface-2),var(--bg-2));border:1px solid var(--accent);border-radius:var(--radius-lg);padding:clamp(26px,4vw,40px);display:grid;grid-template-columns:1fr auto;gap:28px;align-items:center;position:relative;overflow:hidden;margin-top:18px}
+.addon::before{content:"";position:absolute;width:300px;height:300px;border-radius:50%;top:-110px;right:-80px;background:radial-gradient(circle,rgba(0,165,223,.3),transparent 65%);filter:blur(10px)}
+.addon .tagpill{display:inline-flex;align-items:center;gap:8px;font-family:var(--font-head);font-weight:600;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);background:rgba(0,165,223,.08);border:1px solid var(--line);padding:6px 13px;border-radius:999px;margin-bottom:12px}
+.addon h3{font-size:clamp(1.4rem,2.6vw,1.9rem);position:relative}
+.addon p{color:var(--muted);max-width:52ch;margin-top:10px;position:relative}
+.cmp{width:100%;border-collapse:collapse;font-size:.92rem;min-width:640px}
+.cmp thead th{font-family:var(--font-head);color:#fff;font-size:.92rem;background:var(--bg-2)}
+.cmp thead th.feat{color:var(--accent)}
+.cmp tbody td:first-child{color:var(--muted);font-weight:400}
+.cmp tbody th{font-family:var(--font-head);color:#fff;font-weight:600;text-align:left}
+.cmp .feat{background:rgba(0,165,223,.06)}
+/* costo de no actuar */
+.cost{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.cost .box{background:var(--surface);border:1px solid var(--line-soft);border-radius:var(--radius);padding:28px}
+.cost .box.bad{border-left:3px solid var(--warn)}
+.cost .box.good{border-left:3px solid var(--accent);background:linear-gradient(135deg,rgba(0,100,177,.12),var(--surface))}
+.cost h3{font-size:1.2rem;margin-bottom:14px}
+.cost ul{list-style:none}
+.cost li{padding:8px 0 8px 26px;position:relative;font-size:.94rem;color:var(--text)}
+.cost .bad li::before{content:"✕";position:absolute;left:0;color:var(--warn)}
+.cost .good li::before{content:"✓";position:absolute;left:0;color:var(--accent)}
+/* quote form */
+.quote{background:linear-gradient(165deg,var(--surface-2),var(--bg-2));border:1px solid var(--accent);border-radius:var(--radius-lg);padding:clamp(28px,5vw,48px);position:relative;overflow:hidden}
+.quote-grid{display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center}
+.quote h2{font-size:clamp(1.7rem,3.2vw,2.3rem)}
+.quote ul{list-style:none;margin:16px 0}
+.quote li{display:flex;gap:10px;padding:6px 0;font-size:.95rem}
+.quote li::before{content:"✓";color:var(--accent);font-weight:700}
+.field input,.field select{background:rgba(5,7,13,.6);border:1px solid var(--line);border-radius:11px;padding:13px 14px;color:#fff;font-family:var(--font-body);font-size:16px;min-height:46px;width:100%}
+.note{text-align:center;font-size:.84rem;color:var(--muted);margin-top:22px}
+@media (max-width:960px){.tiers{grid-template-columns:1fr;max-width:460px;margin:0 auto}.tier.feat{transform:none}.addon{grid-template-columns:1fr}.cost{grid-template-columns:1fr}.quote-grid{grid-template-columns:1fr}.foot-grid{grid-template-columns:1fr 1fr}.navlinks{display:none}.burger{display:grid;place-items:center}}
+@media (max-width:560px){.fields{grid-template-columns:1fr}.foot-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+
+<header id="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html" aria-label="GIN Real Estate — inicio">
+      <svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true" role="img" aria-label="GIN Real Estate"><path d="M54.29 81.49 C48.83 80.41 42.80 77.28 38.93 73.52 C35.47 70.15 35.09 69.32 36.79 68.78 C37.38 68.59 39.73 67.23 42.00 65.74 L46.13 63.05 L47.71 64.71 C52.01 69.23 60.12 70.86 66.45 68.48 C70.17 67.07 74.12 63.73 75.69 60.64 C76.28 59.49 76.76 58.42 76.76 58.26 C76.76 58.09 73.23 57.96 68.93 57.96 C62.87 57.96 61.17 57.80 61.37 57.26 C61.52 56.87 62.23 54.49 62.96 51.97 C63.96 48.45 64.54 47.31 65.38 47.10 C65.99 46.95 71.86 46.90 78.42 46.98 L90.35 47.14 L90.51 50.83 C91.00 61.97 84.00 73.73 73.91 78.71 C71.42 79.94 68.03 81.06 65.36 81.54 C60.06 82.48 59.28 82.48 54.29 81.49 Z M22.60 65.03 C17.93 61.91 9.00 48.51 10.82 47.36 C11.24 47.10 11.78 46.88 12.03 46.87 C12.28 46.87 14.82 45.24 17.67 43.25 C26.36 37.19 31.55 35.46 36.78 36.87 C38.58 37.35 40.14 38.44 42.64 40.95 C45.80 44.12 51.85 53.01 51.75 54.33 C51.69 55.07 37.88 64.22 34.60 65.69 C32.99 66.41 30.89 66.81 28.70 66.82 C25.77 66.83 24.92 66.58 22.60 65.03 Z M75.40 41.93 C74.11 39.43 69.74 35.92 66.30 34.62 C60.45 32.42 51.79 34.00 48.24 37.93 C47.66 38.57 46.95 39.10 46.66 39.10 C46.37 39.10 45.02 38.11 43.65 36.91 C42.28 35.70 40.06 34.30 38.71 33.78 C37.36 33.27 36.26 32.68 36.26 32.48 C36.26 31.66 41.20 27.38 44.31 25.52 C57.65 17.52 75.64 20.94 84.38 33.15 L86.18 35.66 L81.50 39.60 C78.93 41.76 76.69 43.53 76.53 43.53 C76.36 43.53 75.86 42.81 75.40 41.93 Z" fill="#fff" fill-rule="evenodd"/></svg>
+      <span class="wm"><b><span class="ac">Gin</span>real</b><span>estate</span></span>
+    </a>
+    <nav class="navlinks" aria-label="Principal">
+      <a href="agentix-ia.html">AGENTIX IA</a><a href="produccion-audiovisual.html">Producción</a><a href="experiencias-tecnologia.html">Tecnología</a>
+      <a href="membresias.html" class="cur">Membresías</a><a href="casos.html">Casos</a><a href="diagnostico.html">Diagnóstico</a>
+      <a class="btn btn-primary nav-cta" href="#cotiza" data-cta="nav_demo">Cotización calificada</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false">☰</button>
+  </div>
+</header>
+<div class="mobile-panel" id="mobilePanel" aria-hidden="true">
+  <button class="mobile-close" id="mobileClose" aria-label="Cerrar menú">×</button>
+  <a href="agentix-ia.html">AGENTIX IA</a><a href="produccion-audiovisual.html">Producción que vende</a><a href="experiencias-tecnologia.html">Experiencias Inmersivas · Smart Pass</a>
+  <a href="membresias.html">Membresías</a><a href="casos.html">Casos</a><a href="diagnostico.html">Diagnóstico gratis</a>
+  <a class="btn btn-primary btn-block" style="margin-top:20px" href="#cotiza">Cotización calificada</a>
+</div>
+
+<nav class="crumb" aria-label="Ruta"><div class="wrap"><a href="index.html">Inicio</a> › <span class="muted">Membresías</span></div></nav>
+
+<main id="main">
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="bg-mesh"></div>
+  <div class="wrap">
+    <p class="eyebrow reveal">Cómo se trabaja con GRE</p>
+    <h1 class="reveal">Una membresía para cada etapa. <span class="hl">Sin rehacer nada al subir.</span></h1>
+    <p class="lede reveal">Empiezas donde estás y escalas cuando estés listo: de Impulso a Crecimiento a Escala, y sumas AGENTIX IA en cualquier momento. Cada nivel construye sobre el anterior, nunca lo reemplaza.</p>
+    <div class="ladder reveal">
+      <span class="st">Impulso</span><span class="ar">→</span><span class="st">Crecimiento</span><span class="ar">→</span><span class="st">Escala</span><span class="ar">+</span><span class="st cx">AGENTIX IA</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TIERS (decoy: el del medio destacado) ===== -->
+<section class="sec" style="padding-top:48px">
+  <div class="wrap">
+    <div class="tiers">
+      <!-- IMPULSO -->
+      <div class="tier reveal">
+        <h3>Impulso</h3>
+        <p class="obj">Encender demanda</p>
+        <p class="for">Para lanzamientos iniciales o proyectos con baja visibilidad que necesitan citas reales rápido.</p>
+        <div class="price">Cotización calificada<small>Inversión según alcance del proyecto</small></div>
+        <ul>
+          <li>Estrategia de 30 días</li>
+          <li>Creativos que venden (1 video corto + piezas)</li>
+          <li>Página de ultra conversión a citas/visitas</li>
+          <li>Smart Pass Premium — 3 tarjetas</li>
+          <li>Campañas Google + Meta</li>
+          <li>Mensajería comercial (guiones)</li>
+          <li>Monitoreo y ajuste semanal</li>
+          <li class="dim">AGENTIX IA (CX) — integrable aparte</li>
+        </ul>
+        <button class="btn btn-ghost btn-block" data-tier="Impulso" data-cta="tier_impulso">Elegir Impulso</button>
+      </div>
+
+      <!-- CRECIMIENTO (feat / decoy target) -->
+      <div class="tier feat reveal" style="transition-delay:.08s">
+        <span class="badge">★ Más elegido</span>
+        <h3>Crecimiento</h3>
+        <p class="obj">Sostener y multiplicar citas</p>
+        <p class="for">Para proyectos activos que ya reciben interés y quieren más agendas y mejor tasa de visita.</p>
+        <div class="price">Cotización calificada<small>El equilibrio ideal valor/resultado</small></div>
+        <ul>
+          <li>Plan de 90 días + 2 sesiones de crecimiento/mes</li>
+          <li>Creativos premium (2 videos/mes) + "Tu desarrollo en 90 s"</li>
+          <li>Página + 1 variante A/B continua</li>
+          <li>Smart Pass Premium — 6 tarjetas</li>
+          <li>Campañas omnicanal (Google·Meta·TikTok·YouTube)</li>
+          <li>Secuencias de follow-up post-lead y post-visita</li>
+          <li>Tablero en tiempo real a cita/visita</li>
+          <li>Contenido de autoridad: webinar o podcast (1/mes)</li>
+        </ul>
+        <button class="btn btn-primary btn-block" data-tier="Crecimiento" data-cta="tier_crecimiento">Elegir Crecimiento</button>
+      </div>
+
+      <!-- ESCALA -->
+      <div class="tier reveal" style="transition-delay:.16s">
+        <h3>Escala</h3>
+        <p class="obj">Dominar tu categoría</p>
+        <p class="for">Para desarrolladores o brokers con varios frentes y metas ambiciosas de apartados.</p>
+        <div class="price">Cotización calificada<small>Para operación de alto volumen</small></div>
+        <ul>
+          <li>Dirección de crecimiento (ejecutiva + trimestral)</li>
+          <li>Creativos de autoridad y renovación</li>
+          <li>Doble embudo: atracción + cierre</li>
+          <li>Re-marketing inteligente</li>
+          <li>Omnicanal completo + Maps + WhatsApp</li>
+          <li>Smart Pass Premium — a medida</li>
+          <li>Tablero ejecutivo + QA continuo</li>
+          <li>AGENTIX IA — integrable y recomendado</li>
+        </ul>
+        <button class="btn btn-ghost btn-block" data-tier="Escala" data-cta="tier_escala">Elegir Escala</button>
+      </div>
+    </div>
+
+    <!-- AGENTIX add-on -->
+    <div class="addon reveal">
+      <div>
+        <span class="tagpill">⬡ La capa que opera la conversión</span>
+        <h3>Suma AGENTIX IA a cualquier membresía.</h3>
+        <p>El CX inmobiliario que atiende, califica y agenda en &lt;5 min, 24/7, en 6 canales. Las membresías llenan tu embudo; AGENTIX IA convierte ese interés en citas mientras tu equipo cierra.</p>
+      </div>
+      <a class="btn btn-primary" href="agentix-ia.html" data-cta="addon_agentix">Conocer AGENTIX IA</a>
+    </div>
+    <p class="note">La <b style="color:#fff">pauta publicitaria se contrata aparte</b> (recomendado distribuir entre Google, Meta, TikTok, YouTube, LinkedIn y Maps según ciudad y etapa).</p>
+  </div>
+</section>
+
+<!-- ===== COMPARATIVA ===== -->
+<section class="sec" style="background:linear-gradient(180deg,var(--bg-2),var(--bg))">
+  <div class="wrap">
+    <div class="sec-head"><p class="eyebrow">Comparativa</p><h2>Qué incluye cada nivel.</h2></div>
+    <div class="cmp-wrap reveal">
+      <table class="cmp">
+        <thead><tr><th>Incluye</th><th>Impulso</th><th class="feat">Crecimiento</th><th>Escala</th></tr></thead>
+        <tbody>
+          <tr><th>Estrategia</th><td>30 días</td><td class="feat">Plan 90 días</td><td>Dirección trimestral</td></tr>
+          <tr><th>Videos cortos / mes</th><td>1</td><td class="feat">2 + "90 segundos"</td><td>Autoridad + renovación</td></tr>
+          <tr><th>Página de ultra conversión</th><td>1</td><td class="feat">1 + variante A/B</td><td>Doble embudo</td></tr>
+          <tr><th>Smart Pass Premium</th><td>3</td><td class="feat">6</td><td>A medida</td></tr>
+          <tr><th>Campañas</th><td>Google + Meta</td><td class="feat">+ TikTok + YouTube</td><td>Omnicanal + Maps + WA</td></tr>
+          <tr><th>Follow-up / secuencias</th><td class="n">—</td><td class="feat y">✓</td><td class="y">Avanzado</td></tr>
+          <tr><th>Re-marketing inteligente</th><td class="n">—</td><td class="feat n">—</td><td class="y">✓</td></tr>
+          <tr><th>Contenido de autoridad</th><td class="n">—</td><td class="feat y">1 / mes</td><td class="y">✓</td></tr>
+          <tr><th>Sesiones de crecimiento</th><td>1 / mes</td><td class="feat">2 / mes</td><td>Ejecutivas</td></tr>
+          <tr><th>Tablero</th><td>Básico</td><td class="feat">Tiempo real</td><td>Ejecutivo + QA</td></tr>
+          <tr><th>AGENTIX IA (CX)</th><td>Add-on</td><td class="feat">Add-on</td><td class="y">Integrable</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ===== COSTO DE NO ACTUAR (neocórtex) ===== -->
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-head center"><p class="eyebrow">Por qué importa</p><h2>El precio real no es la membresía. Es lo que pierdes sin ella.</h2></div>
+    <div class="cost">
+      <div class="box bad reveal">
+        <h3>Cada mes sin sistema</h3>
+        <ul>
+          <li>Leads que se enfrían por respuesta lenta</li>
+          <li>Pauta que entrega clientes a tu competencia</li>
+          <li>Citas que nunca se agendan</li>
+          <li>Equipo saturado, seguimiento flojo</li>
+          <li>Decisiones a ciegas, sin tablero</li>
+        </ul>
+      </div>
+      <div class="box good reveal" style="transition-delay:.08s">
+        <h3>Cada mes con GRE</h3>
+        <ul>
+          <li>Respuesta en minutos, 24/7</li>
+          <li>Pauta que se convierte en citas reales</li>
+          <li>Agenda llena de visitas calificadas</li>
+          <li>Tu equipo enfocado en cerrar</li>
+          <li>Tablero a cita, visita y apartado</li>
+        </ul>
+      </div>
+    </div>
+    <p class="note">Un equipo interno equivalente (estrategia + creativos + pauta + atención 24/7) cuesta [VALIDAR $/mes]. GRE lo opera como sistema, por una fracción.</p>
+  </div>
+</section>
+
+<!-- ===== QUOTE / COTIZACIÓN ===== -->
+<section class="sec" id="cotiza">
+  <div class="wrap">
+    <div class="quote reveal">
+      <div class="bg-mesh"></div>
+      <div class="quote-grid">
+        <div>
+          <h2>Tu cotización calificada en una conversación.</h2>
+          <ul>
+            <li>Revisamos tu proyecto y tu etapa</li>
+            <li>Definimos la membresía correcta para ti</li>
+            <li>Propuesta a la medida, sin paquetes genéricos</li>
+          </ul>
+          <div class="guar"><span>🛡</span> Sin compromiso · respuesta el mismo día</div>
+        </div>
+        <div>
+          <div class="form-card">
+            <form id="quoteForm" novalidate>
+              <div class="fields">
+                <div class="field full"><label for="q-name">Nombre</label><input id="q-name" name="name" required placeholder="Tu nombre" /></div>
+                <div class="field"><label for="q-email">Correo</label><input id="q-email" name="email" type="email" required placeholder="tu@correo.com" inputmode="email" /></div>
+                <div class="field"><label for="q-phone">WhatsApp</label><input id="q-phone" name="phone" type="tel" required placeholder="+52 ..." inputmode="tel" /></div>
+                <div class="field"><label for="q-project">Proyecto / desarrollo</label><input id="q-project" name="company" placeholder="Nombre del proyecto" /></div>
+                <div class="field"><label for="q-city">Ciudad</label><input id="q-city" name="city" placeholder="Mérida, Tulum…" /></div>
+                <div class="field full"><label for="q-tier">Membresía de interés</label>
+                  <select id="q-tier" name="tier" required>
+                    <option value="" selected disabled>Selecciona…</option>
+                    <option>Impulso</option><option>Crecimiento</option><option>Escala</option><option>No estoy seguro, asesórenme</option>
+                  </select>
+                </div>
+              </div>
+              <label class="consent"><input type="checkbox" name="consent" required /><span>Acepto el <a href="aviso-de-privacidad.html">aviso de privacidad</a> (LFPDPPP) y que GRE me contacte con mi cotización.</span></label>
+              <input type="hidden" name="source" value="membresias_quote" />
+              <input type="hidden" name="utm_source" /><input type="hidden" name="utm_medium" /><input type="hidden" name="utm_campaign" /><input type="hidden" name="page_url" />
+              <button class="btn btn-primary btn-block" type="submit" data-cta="quote_submit" style="margin-top:16px">Solicitar mi cotización</button>
+            </form>
+            <div class="form-ok" id="quoteOk"><div class="big">✓ Solicitud recibida</div><p class="muted">Revisamos tu proyecto y te enviamos tu cotización calificada hoy mismo.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="sec faq" style="background:linear-gradient(180deg,var(--bg-2),var(--bg))">
+  <div class="wrap" style="max-width:820px">
+    <div class="sec-head center"><p class="eyebrow">Preguntas frecuentes</p><h2>Sobre las membresías.</h2></div>
+    <details class="reveal"><summary>¿Por qué no publican precios fijos?</summary><div class="a">Porque cada desarrollo es distinto: etapa, ciudad, inventario y objetivo cambian el alcance. Damos una cotización calificada tras revisar tu proyecto, para que pagues por lo que realmente mueve tus citas y apartados.</div></details>
+    <details class="reveal"><summary>¿Puedo cambiar de membresía después?</summary><div class="a">Sí. Migras de Impulso a Crecimiento a Escala —y sumas AGENTIX IA— sin rehacer nada: cada nivel construye sobre el anterior.</div></details>
+    <details class="reveal"><summary>¿La pauta publicitaria está incluida?</summary><div class="a">No. La inversión en pauta se contrata aparte y se distribuye entre las plataformas adecuadas según tu ciudad y etapa. Nosotros la estrategamos y optimizamos.</div></details>
+    <details class="reveal"><summary>¿Qué es AGENTIX IA y por qué se cobra aparte?</summary><div class="a">Es el CX inmobiliario operado por IA que atiende, califica y agenda 24/7. Se suma a cualquier membresía porque es la capa que opera la conversión; muchos proyectos lo integran desde Crecimiento o Escala.</div></details>
+    <details class="reveal"><summary>¿Cuánto tardan los resultados?</summary><div class="a">Impulso busca citas reales rápido; el sistema completo (orgánico + conversión) madura en 90 días. La velocidad de respuesta con AGENTIX IA impacta desde el día uno.</div></details>
+  </div>
+</section>
+
+<!-- ===== CTA FINAL ===== -->
+<section class="sec final">
+  <div class="wrap">
+    <p class="eyebrow center reveal">El siguiente paso</p>
+    <h2 class="reveal">Elige la etapa. Nosotros operamos el sistema.</h2>
+    <div class="reveal" style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:26px">
+      <a class="btn btn-primary" href="#cotiza" data-cta="final_quote">Solicitar mi cotización calificada</a>
+      <a class="btn btn-ghost" href="diagnostico.html" data-cta="final_engine">Primero, mi diagnóstico gratis</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<style id="tb-css">
+.tb-sec{padding:clamp(40px,5vw,72px) 0;border-top:1px solid rgba(255,255,255,.06)}
+.tb-wrap{max-width:1120px;margin:0 auto;padding:0 24px;text-align:center}
+.tb-kick{font-family:'Rubik',sans-serif;font-size:.74rem;letter-spacing:.24em;text-transform:uppercase;color:#00A5DF;font-weight:700;margin:0}
+.tb-sec h2{font-family:'Rubik',sans-serif;font-weight:800;color:#fff;font-size:clamp(1.35rem,2.6vw,2rem);margin:10px 0 8px;line-height:1.14}
+.tb-sub{color:#9fb3c8;max-width:66ch;margin:0 auto 30px;font-size:1rem;line-height:1.5}
+.tb-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+@media(max-width:880px){.tb-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.tb-grid{grid-template-columns:1fr}}
+.tb-badge{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;min-height:120px;padding:22px 16px;border-radius:16px;background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.10);transition:transform .25s,border-color .25s,box-shadow .25s;overflow:hidden}
+.tb-badge::before{content:"";position:absolute;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(0,165,223,.22),transparent 62%);left:var(--mx,-200px);top:var(--my,-200px);transform:translate(-50%,-50%);opacity:0;transition:opacity .3s;pointer-events:none}
+.tb-badge:hover{transform:translateY(-4px);border-color:rgba(0,165,223,.5);box-shadow:0 16px 40px rgba(0,0,0,.4)}
+.tb-badge:hover::before{opacity:1}
+.tb-logo{height:34px;width:auto;max-width:130px;object-fit:contain;position:relative;z-index:1}
+.tb-role{font-family:'Fira Sans',sans-serif;color:#8aa0b8;font-size:.74rem;letter-spacing:.05em;position:relative;z-index:1}
+</style>
+<section class="tb-sec"><div class="tb-wrap">
+<!-- [VALIDAR] reemplazar SVG por badges oficiales (mismos nombres en assets/badges/); confirmar tier de cada programa -->
+<p class="tb-kick reveal">Respaldo &amp; certificaciones</p>
+<h2 class="reveal">Certificados por las plataformas l&iacute;deres del mundo.</h2>
+<p class="tb-sub reveal">Certificaciones oficiales de las plataformas que mueven la inversi&oacute;n publicitaria del mundo — y el stack de IA m&aacute;s avanzado de la industria operando detr&aacute;s.</p>
+<div class="tb-grid reveal">
+<div class="tb-badge"><img class="tb-logo" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNTAgNDAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR29vZ2xlIj48ZyBmb250LWZhbWlseT0iQXJpYWwsSGVsdmV0aWNhLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMzYiIGZvbnQtd2VpZ2h0PSI1MDAiIGxldHRlci1zcGFjaW5nPSItMS41Ij48dGV4dCB5PSIzMiI+PHRzcGFuIHg9IjIiIGZpbGw9IiM0Mjg1RjQiPkc8L3RzcGFuPjx0c3BhbiBmaWxsPSIjRUE0MzM1Ij5vPC90c3Bhbj48dHNwYW4gZmlsbD0iI0ZCQkMwNSI+bzwvdHNwYW4+PHRzcGFuIGZpbGw9IiM0Mjg1RjQiPmc8L3RzcGFuPjx0c3BhbiBmaWxsPSIjMzRBODUzIj5sPC90c3Bhbj48dHNwYW4gZmlsbD0iI0VBNDMzNSI+ZTwvdHNwYW4+PC90ZXh0PjwvZz48L3N2Zz4=" alt="Google Partner" loading="lazy" onerror="this.style.display='none'"><span class="tb-role">Partner</span></div>
+<div class="tb-badge"><img class="tb-logo" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNTAgNDAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR29vZ2xlIj48ZyBmb250LWZhbWlseT0iQXJpYWwsSGVsdmV0aWNhLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMzYiIGZvbnQtd2VpZ2h0PSI1MDAiIGxldHRlci1zcGFjaW5nPSItMS41Ij48dGV4dCB5PSIzMiI+PHRzcGFuIHg9IjIiIGZpbGw9IiM0Mjg1RjQiPkc8L3RzcGFuPjx0c3BhbiBmaWxsPSIjRUE0MzM1Ij5vPC90c3Bhbj48dHNwYW4gZmlsbD0iI0ZCQkMwNSI+bzwvdHNwYW4+PHRzcGFuIGZpbGw9IiM0Mjg1RjQiPmc8L3RzcGFuPjx0c3BhbiBmaWxsPSIjMzRBODUzIj5sPC90c3Bhbj48dHNwYW4gZmlsbD0iI0VBNDMzNSI+ZTwvdHNwYW4+PC90ZXh0PjwvZz48L3N2Zz4=" alt="Google Developer" loading="lazy" onerror="this.style.display='none'"><span class="tb-role">Developer</span></div>
+<div class="tb-badge"><img class="tb-logo" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNTAgNDQiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iTWV0YSI+PHBhdGggZD0iTTcgMzEgQzcgMTcgMTUgMTQgMjEgMjEgQzI2IDI3IDMwIDMzIDM3IDMzIEM0NiAzMyA1MCAyMiA1NSAxNSBDNTkgMTAgNjYgMTAgNzAgMTUgQzc1IDIxIDc1IDI4IDc1IDMxIiBmaWxsPSJub25lIiBzdHJva2U9IiMwMDY0RTAiIHN0cm9rZS13aWR0aD0iNy41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48dGV4dCB4PSI4MyIgeT0iMzQiIGZvbnQtZmFtaWx5PSJBcmlhbCxIZWx2ZXRpY2Esc2Fucy1zZXJpZiIgZm9udC1zaXplPSIzMiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzAwNjRFMCI+TWV0YTwvdGV4dD48L3N2Zz4=" alt="Meta Business Partner" loading="lazy" onerror="this.style.display='none'"><span class="tb-role">Business Partner</span></div>
+<div class="tb-badge"><img class="tb-logo" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMTAgNDQiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iRmFjZWJvb2siPjxjaXJjbGUgY3g9IjIyIiBjeT0iMjIiIHI9IjIwIiBmaWxsPSIjMDg2NkZGIi8+PHBhdGggZD0iTTI0LjcgMzVWMjMuNmgzLjhsLjYtNC41aC00LjR2LTIuOGMwLTEuMy40LTIuMiAyLjItMi4yaDIuM1YxMGMtLjQgMC0xLjgtLjItMy40LS4yLTMuNCAwLTUuNyAyLjEtNS43IDUuOXYzLjNIMTZ2NC41aDMuOVYzNXoiIGZpbGw9IiNmZmYiLz48dGV4dCB4PSI1MCIgeT0iMzMiIGZvbnQtZmFtaWx5PSJBcmlhbCxIZWx2ZXRpY2Esc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyOSIgZm9udC13ZWlnaHQ9IjcwMCIgbGV0dGVyLXNwYWNpbmc9Ii0xIiBmaWxsPSIjMDg2NkZGIj5mYWNlYm9vazwvdGV4dD48L3N2Zz4=" alt="Facebook Developer" loading="lazy" onerror="this.style.display='none'"><span class="tb-role">Developer</span></div>
+<div class="tb-badge"><img class="tb-logo" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgNTYiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iQW1hem9uIFdlYiBTZXJ2aWNlcyI+PHRleHQgeD0iNiIgeT0iMzAiIGZvbnQtZmFtaWx5PSJBcmlhbCxIZWx2ZXRpY2Esc2Fucy1zZXJpZiIgZm9udC1zaXplPSIzMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiIgbGV0dGVyLXNwYWNpbmc9IjEiPmF3czwvdGV4dD48cGF0aCBkPSJNOSA0MSBDMzEgNTEgNjEgNTEgODMgNDEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0ZGOTkwMCIgc3Ryb2tlLXdpZHRoPSI0LjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik03NSAzNSBsMTAgNiAtOCA3IiBmaWxsPSJub25lIiBzdHJva2U9IiNGRjk5MDAiIHN0cm9rZS13aWR0aD0iNC41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4=" alt="Amazon Web Services Partner" loading="lazy" onerror="this.style.display='none'"><span class="tb-role">Partner</span></div>
+<div class="tb-badge"><img class="tb-logo" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNTIgMzQiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iTlZJRElBIj48ZyBmaWxsPSIjNzZCOTAwIj48cGF0aCBkPSJNNCA2IEMxNSAzIDI3IDYgMzEgMTYgQzI2IDEyIDE2IDEyIDExIDE5IEM5IDE0IDYgOSA0IDYgWiBNMTQgMTIgQzE5IDExIDI0IDEzIDI2IDE3IEMyMiAxNSAxNyAxNiAxNSAxOSBDMTQgMTYgMTQgMTMgMTQgMTIgWiIvPjx0ZXh0IHg9IjQwIiB5PSIyNyIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjI0IiBmb250LXdlaWdodD0iODAwIiBsZXR0ZXItc3BhY2luZz0iMC41Ij5OVklESUE8L3RleHQ+PC9nPjwvc3ZnPg==" alt="NVIDIA Partner" loading="lazy" onerror="this.style.display='none'"><span class="tb-role">Partner</span></div>
+<div class="tb-badge"><img class="tb-logo" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzggNDAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iQ2hhdEdQVCI+PGcgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjMuNCIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48cGF0aCBkPSJNMjAgN2E5IDkgMCAwIDEgOSA5djhhOSA5IDAgMCAxLTkgOSA5IDkgMCAwIDEtOS05di04YTkgOSAwIDAgMSA5LTl6IiB0cmFuc2Zvcm09InJvdGF0ZSgwIDIwIDIwKSIvPjxwYXRoIGQ9Ik05IDE0bDExIDYgMTEtNk05IDI2bDExLTZNMzEgMjZsLTExLTYiIC8+PC9nPjx0ZXh0IHg9IjQ0IiB5PSIzMCIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj5DaGF0R1BUPC90ZXh0Pjwvc3ZnPg==" alt="ChatGPT" loading="lazy" onerror="this.style.display='none'"><span class="tb-role">AI Stack</span></div>
+<div class="tb-badge"><img class="tb-logo" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxOTYgNDAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iQW50aHJvcGljIj48ZyBmaWxsPSIjRDk3NzU3Ij48cGF0aCBkPSJNMTQgOCBMMjYgMzIgSDE5LjUgTDE3IDI2LjUgSDkgTDYuNSAzMiBIMCBaIE0xMyAxNC41IEwxMC41IDIxIEgxNS41IFoiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIsMCkiLz48cGF0aCBkPSJNMjIgOCBIMjkgTDQxIDMyIEgzNCBaIi8+PC9nPjx0ZXh0IHg9IjUwIiB5PSIzMCIgZm9udC1mYW1pbHk9Ikdlb3JnaWEsc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiNmZmZmZmYiIGxldHRlci1zcGFjaW5nPSIuNSI+QW50aHJvcGljPC90ZXh0Pjwvc3ZnPg==" alt="Anthropic" loading="lazy" onerror="this.style.display='none'"><span class="tb-role">AI Stack</span></div>
+<div class="tb-badge"><img class="tb-logo" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjggNDAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR2VtaW5pIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImdnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjNDc5NkUzIi8+PHN0b3Agb2Zmc2V0PSIuNSIgc3RvcC1jb2xvcj0iIzkxNzdDNyIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI0Q2Njc4RSIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxwYXRoIGQ9Ik0yMCAyIEMyMSAxMiAyOCAxOSAzOCAyMCBDMjggMjEgMjEgMjggMjAgMzggQzE5IDI4IDEyIDIxIDIgMjAgQzEyIDE5IDE5IDEyIDIwIDIgWiIgZmlsbD0idXJsKCNnZykiLz48dGV4dCB4PSI0OCIgeT0iMzAiIGZvbnQtZmFtaWx5PSJBcmlhbCxIZWx2ZXRpY2Esc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNiIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iI2ZmZmZmZiI+R2VtaW5pPC90ZXh0Pjwvc3ZnPg==" alt="Google Gemini" loading="lazy" onerror="this.style.display='none'"><span class="tb-role">AI Stack</span></div>
+</div></div></section>
+<script>(function(){document.querySelectorAll('.tb-badge').forEach(function(b){b.addEventListener('pointermove',function(e){var r=b.getBoundingClientRect();b.style.setProperty('--mx',(e.clientX-r.left)+'px');b.style.setProperty('--my',(e.clientY-r.top)+'px')})})})();</script>
+<style id="gp-css">
+.gp-sec{padding:clamp(48px,6vw,90px) 0;background:radial-gradient(120% 120% at 50% -10%,rgba(0,100,177,.16),transparent 60%)}
+.gp-wrap{max-width:1080px;margin:0 auto;padding:0 24px;text-align:center}
+.gp-kick{font-family:'Rubik',sans-serif;font-size:.76rem;letter-spacing:.22em;text-transform:uppercase;color:#00A5DF;font-weight:700;margin:0}
+.gp-sec h2{font-family:'Rubik',sans-serif;font-weight:800;color:#fff;font-size:clamp(1.6rem,3vw,2.4rem);margin:12px 0 8px;line-height:1.12}
+.gp-sub{color:#9fb3c8;max-width:58ch;margin:0 auto;font-size:1.05rem}
+.gp-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:32px 0 24px;text-align:left}
+@media(max-width:780px){.gp-grid{grid-template-columns:1fr}}
+.gp-card{position:relative;padding:30px 28px;border-radius:20px;background:linear-gradient(160deg,rgba(255,255,255,.05),rgba(255,255,255,.02));border:1px solid rgba(0,165,223,.22);overflow:hidden}
+.gp-card svg.seal{position:absolute;top:-18px;right:-18px;width:104px;height:104px;color:#00A5DF;opacity:.14}
+.gp-tag{display:inline-flex;align-items:center;gap:8px;font-family:'Rubik',sans-serif;font-weight:700;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:#5fe0ff;margin:0 0 12px}
+.gp-card h3{font-family:'Rubik',sans-serif;color:#fff;font-weight:800;font-size:1.22rem;margin:0 0 10px;line-height:1.2}
+.gp-card p{color:#aebfd2;font-size:1rem;line-height:1.55;margin:0}
+.gp-card .big{color:#fff;font-weight:700}
+.gp-scarcity{display:inline-flex;align-items:center;gap:10px;background:rgba(5,7,13,.5);border:1px solid rgba(255,255,255,.12);border-radius:999px;padding:11px 20px;color:#cfe0ee;font-size:.92rem;margin-bottom:26px}
+.gp-scarcity b{color:#fff}
+.gp-cta{font-family:'Rubik',sans-serif;font-weight:700;font-size:1rem;display:inline-flex;align-items:center;gap:8px;padding:16px 30px;border-radius:999px;background:linear-gradient(135deg,#00A5DF,#0064B1);color:#fff;box-shadow:0 0 44px rgba(0,165,223,.35);transition:transform .2s,box-shadow .2s}
+.gp-cta:hover{transform:translateY(-2px);box-shadow:0 0 60px rgba(0,165,223,.55)}
+</style>
+<section class="gp-sec" id="garantias"><div class="gp-wrap">
+<p class="gp-kick reveal">Riesgo cero para ti</p>
+<h2 class="reveal">Dos garantías que ponen el resultado de tu lado.</h2>
+<p class="gp-sub reveal">No te pedimos fe. Te damos por escrito lo que vas a recibir — y qué pasa si no lo cumplimos.</p>
+<div class="gp-grid">
+<div class="gp-card reveal"><svg class="seal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg><p class="gp-tag">◆ Garantía de Cobertura Total</p><h3>Tus leads, contactados antes de que se enfríen.</h3><p>Contactamos al <span class="big">90% de tus leads en menos de 3 minutos</span>. Si un mes no lo cumplimos, <span class="big">ese mes no lo pagas</span>. Así de simple.</p></div>
+<div class="gp-card reveal d1"><svg class="seal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg><p class="gp-tag">◆ Pacto de Rendimiento</p><h3>Operación enterprise, por contrato.</h3><p><span class="big">99.7% de disponibilidad</span>, tu ecosistema vivo en <span class="big">90 días</span>, soporte en <span class="big">menos de 4 horas</span> y tu IA mejorando cada trimestre. Si algo falla, lo corregimos en <span class="big">30 días</span>.</p></div>
+</div>
+<div class="gp-scarcity reveal">⬡ <span>Abrimos solo <b>9 proyectos por trimestre</b> — la calidad no se reparte.</span></div>
+<div class="reveal"><a class="gp-cta" href="demo.html" data-cta="garantias_demo">Asegura tu lugar este trimestre →</a></div>
+</div></section>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="index.html" aria-label="GIN Real Estate"><svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true" role="img" aria-label="GIN Real Estate"><path d="M54.29 81.49 C48.83 80.41 42.80 77.28 38.93 73.52 C35.47 70.15 35.09 69.32 36.79 68.78 C37.38 68.59 39.73 67.23 42.00 65.74 L46.13 63.05 L47.71 64.71 C52.01 69.23 60.12 70.86 66.45 68.48 C70.17 67.07 74.12 63.73 75.69 60.64 C76.28 59.49 76.76 58.42 76.76 58.26 C76.76 58.09 73.23 57.96 68.93 57.96 C62.87 57.96 61.17 57.80 61.37 57.26 C61.52 56.87 62.23 54.49 62.96 51.97 C63.96 48.45 64.54 47.31 65.38 47.10 C65.99 46.95 71.86 46.90 78.42 46.98 L90.35 47.14 L90.51 50.83 C91.00 61.97 84.00 73.73 73.91 78.71 C71.42 79.94 68.03 81.06 65.36 81.54 C60.06 82.48 59.28 82.48 54.29 81.49 Z M22.60 65.03 C17.93 61.91 9.00 48.51 10.82 47.36 C11.24 47.10 11.78 46.88 12.03 46.87 C12.28 46.87 14.82 45.24 17.67 43.25 C26.36 37.19 31.55 35.46 36.78 36.87 C38.58 37.35 40.14 38.44 42.64 40.95 C45.80 44.12 51.85 53.01 51.75 54.33 C51.69 55.07 37.88 64.22 34.60 65.69 C32.99 66.41 30.89 66.81 28.70 66.82 C25.77 66.83 24.92 66.58 22.60 65.03 Z M75.40 41.93 C74.11 39.43 69.74 35.92 66.30 34.62 C60.45 32.42 51.79 34.00 48.24 37.93 C47.66 38.57 46.95 39.10 46.66 39.10 C46.37 39.10 45.02 38.11 43.65 36.91 C42.28 35.70 40.06 34.30 38.71 33.78 C37.36 33.27 36.26 32.68 36.26 32.48 C36.26 31.66 41.20 27.38 44.31 25.52 C57.65 17.52 75.64 20.94 84.38 33.15 L86.18 35.66 L81.50 39.60 C78.93 41.76 76.69 43.53 76.53 43.53 C76.36 43.53 75.86 42.81 75.40 41.93 Z" fill="#fff" fill-rule="evenodd"/></svg><span class="wm"><b><span class="ac">Gin</span>real</b><span>estate</span></span></a>
+        <p>El socio PropTech que convierte interés inmobiliario en citas, visitas y apartados reales.</p>
+        <div class="cert"><span>Socio Certificado Google</span><span>Meta Business Partner</span><span>Meta Developer</span></div>
+      </div>
+      <div><h4>Soluciones</h4><a href="agentix-ia.html">AGENTIX IA</a><a href="produccion-audiovisual.html">Producción audiovisual</a><a href="experiencias-tecnologia.html">Experiencias Inmersivas · Smart Pass</a><a href="showroom-vr.html">Showroom VR</a><a href="inteligencia.html">Inteligencia</a></div>
+      <div><h4>Empresa</h4><a href="como-funciona.html">Cómo funciona</a><a href="casos.html">Casos de éxito</a><a href="membresias.html">Membresías</a><a href="about.html">Quiénes somos</a><a href="diagnostico.html">Diagnóstico gratis</a></div>
+      <div><h4>Contacto</h4><a href="https://wa.me/5215575091151?text=Hola%20GRE%2C%20quiero%20una%20cotizaci%C3%B3n" data-cta="footer_whatsapp">WhatsApp · 55 7509 1151</a><a href="mailto:proyecta@ginrealestate.com">proyecta@ginrealestate.com</a><p class="muted" style="font-size:.84rem;padding-top:8px">Mérida · CDMX · Monterrey · Tulum · Riviera Maya · Orlando</p></div>
+    </div>
+    <style>
+.gre-social{display:flex;gap:12px;align-items:center;justify-content:center;padding:24px 0 6px;border-top:1px solid rgba(255,255,255,.08);margin-top:6px}
+.gre-social a{display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.10);color:#cfe0ee;transition:transform .2s,border-color .2s,background .2s,color .2s}
+.gre-social a:hover{background:rgba(0,165,223,.14);border-color:#00A5DF;color:#fff;transform:translateY(-2px)}
+.gre-social svg{width:19px;height:19px}
+</style><div class="gre-social" aria-label="Redes sociales GIN Real Estate"><a href="https://www.instagram.com/ginrealestate/" target="_blank" rel="noopener" aria-label="Instagram" data-cta="social_ig"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.2" cy="6.8" r="1.3" fill="currentColor"/></svg></a><a href="https://www.facebook.com/ginrealestate/" target="_blank" rel="noopener" aria-label="Facebook" data-cta="social_fb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 9h3l.4-3H14V4.4c0-.9.3-1.4 1.6-1.4H17.5V.2C17 .1 16 0 14.9 0 12.3 0 10.3 1.6 10.3 4.1V6H7.6v3h2.7v9H14V9z" fill="currentColor"/></svg></a><a href="https://www.linkedin.com/company/ginrealestate/" target="_blank" rel="noopener" aria-label="LinkedIn" data-cta="social_li"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 11-.02 5.001A2.5 2.5 0 014.98 3.5zM3 9h4v12H3V9zm6 0h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.3c0-1.27-.02-2.9-1.77-2.9-1.77 0-2.04 1.38-2.04 2.8V21H9V9z" fill="currentColor"/></svg></a><a href="https://www.tiktok.com/@ginrealestate" target="_blank" rel="noopener" aria-label="TikTok" data-cta="social_tt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 3c.3 2.1 1.5 3.4 3.4 3.6v2.4c-1.1.1-2.2-.2-3.4-.8v5.6c0 3.3-2.5 5.3-5.2 5.3-2.6 0-4.6-2-4.6-4.6 0-2.8 2.3-4.7 5.2-4.4v2.5c-.4-.1-.9-.2-1.3-.1-1.1.2-1.7 1-1.6 2.1.1 1 1 1.8 2 1.7 1.1-.1 1.8-1 1.8-2.2V3h1.7z" fill="currentColor"/></svg></a><a href="https://www.youtube.com/@ginrealestate" target="_blank" rel="noopener" aria-label="YouTube" data-cta="social_yt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.5a3 3 0 00-2.1-2.1C19 5 12 5 12 5s-7 0-8.9.4A3 3 0 001 7.5 31 31 0 00.6 12 31 31 0 001 16.5a3 3 0 002.1 2.1C5 19 12 19 12 19s7 0 8.9-.4a3 3 0 002.1-2.1A31 31 0 0023.4 12 31 31 0 0023 7.5zM9.8 15.3V8.7l5.7 3.3-5.7 3.3z" fill="currentColor"/></svg></a></div>
+<div class="foot-bottom"><span>© <span id="yr"></span> GIN Real Estate. Todos los derechos reservados.</span><span><a href="aviso-de-privacidad.html">Aviso de Privacidad</a> · <a href="cookies.html">Cookies</a> · <a href="terminos.html">Términos</a></span></div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5215575091151?text=Hola%20GRE%2C%20quiero%20una%20cotizaci%C3%B3n%20de%20membres%C3%ADa" aria-label="Escríbenos por WhatsApp" data-cta="float_whatsapp"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm5.8 14.06c-.25.69-1.45 1.32-1.99 1.36-.51.05-1.16.21-3.76-.78-3.16-1.21-5.16-4.42-5.32-4.63-.16-.21-1.27-1.69-1.27-3.23 0-1.54.81-2.29 1.09-2.61.28-.31.61-.39.81-.39.2 0 .41 0 .59.01.19.01.44-.07.69.53.25.6.86 2.08.94 2.23.08.16.13.34.02.55-.11.21-.16.34-.32.52-.16.18-.34.41-.48.55-.16.16-.33.34-.14.66.19.32.84 1.39 1.8 2.25 1.24 1.1 2.29 1.44 2.61 1.6.32.16.51.13.69-.08.18-.21.8-.93 1.01-1.25.21-.32.42-.27.71-.16.29.11 1.84.87 2.16 1.03.32.16.53.24.61.37.08.14.08.78-.17 1.47Z"/></svg></a>
+
+<div class="cookie" id="cookie" role="dialog" aria-label="Consentimiento de cookies"><p>Usamos cookies para medir y mejorar tu experiencia. <a href="cookies.html">Más información</a>.</p><button class="btn btn-ghost" id="cookieReject">Solo esenciales</button><button class="btn btn-primary" id="cookieAccept">Aceptar</button></div>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://ginrealestate.mx/#org","name":"GIN Real Estate","url":"https://ginrealestate.mx/"},
+{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://ginrealestate.mx/"},{"@type":"ListItem","position":2,"name":"Membresías","item":"https://ginrealestate.mx/membresias"}]},
+{"@type":"Service","name":"Membresías GIN Real Estate","provider":{"@id":"https://ginrealestate.mx/#org"},"description":"Membresías de comercialización inmobiliaria por etapa: Impulso, Crecimiento y Escala, con AGENTIX IA integrable.","hasOfferCatalog":{"@type":"OfferCatalog","name":"Membresías GRE","itemListElement":[
+{"@type":"Offer","name":"Impulso","description":"Encender demanda y generar citas reales rápido."},
+{"@type":"Offer","name":"Crecimiento","description":"Sostener demanda y elevar la tasa de cita y visita."},
+{"@type":"Offer","name":"Escala","description":"Dominar la categoría y empujar apartados."}]}},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"¿Por qué no publican precios fijos?","acceptedAnswer":{"@type":"Answer","text":"Porque cada desarrollo es distinto en etapa, ciudad, inventario y objetivo. GRE da una cotización calificada tras revisar el proyecto."}},
+{"@type":"Question","name":"¿Puedo cambiar de membresía después?","acceptedAnswer":{"@type":"Answer","text":"Sí. Se migra de Impulso a Crecimiento a Escala y se suma AGENTIX IA sin rehacer nada; cada nivel construye sobre el anterior."}},
+{"@type":"Question","name":"¿La pauta publicitaria está incluida?","acceptedAnswer":{"@type":"Answer","text":"No. La pauta se contrata aparte y se distribuye según ciudad y etapa; GRE la estrategia y optimiza."}}
+]}
+]}
+</script>
+
+<script>
+var CRM_WEBHOOK_URL='PEGA_AQUI_TU_WEBHOOK_GHL'; /* [VALIDAR] */
+var GA4_ID='G-XXXXXXX'; /* [VALIDAR] */
+function track(n,p){try{if(window.gtag)gtag('event',n,p||{});}catch(e){}}
+var hdr=document.getElementById('site-header');
+addEventListener('scroll',function(){hdr.classList.toggle('scrolled',scrollY>20);},{passive:true});
+document.getElementById('yr').textContent=new Date().getFullYear();
+var burger=document.getElementById('burger'),panel=document.getElementById('mobilePanel'),mClose=document.getElementById('mobileClose');
+function toggleMenu(o){panel.classList.toggle('open',o);panel.setAttribute('aria-hidden',!o);burger.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':'';}
+burger.addEventListener('click',function(){toggleMenu(true);});mClose.addEventListener('click',function(){toggleMenu(false);});
+panel.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){toggleMenu(false);});});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.14});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+(function(){var p=new URLSearchParams(location.search);['utm_source','utm_medium','utm_campaign'].forEach(function(k){var f=document.querySelector('input[name="'+k+'"]');if(f)f.value=p.get(k)||'';});var pu=document.querySelector('input[name="page_url"]');if(pu)pu.value=location.href;})();
+/* tier CTA -> preselecciona y baja al form */
+document.querySelectorAll('[data-tier]').forEach(function(b){b.addEventListener('click',function(){var t=b.getAttribute('data-tier');var sel=document.getElementById('q-tier');if(sel)sel.value=t;track('cta_click',{cta_id:b.getAttribute('data-cta'),tier:t});document.getElementById('cotiza').scrollIntoView({behavior:'smooth'});});});
+document.querySelectorAll('[data-cta]:not([data-tier])').forEach(function(el){el.addEventListener('click',function(){var id=el.getAttribute('data-cta');track('cta_click',{cta_id:id});if(id&&id.indexOf('whatsapp')>-1)track('whatsapp_click',{location:id});});});
+var qf=document.getElementById('quoteForm');
+qf.addEventListener('submit',function(ev){ev.preventDefault();var f=ev.target;
+  if(!f.name.value.trim()){f.name.focus();return;}
+  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.email.value.trim())){f.email.focus();return;}
+  if(!f.phone.value.trim()){f.phone.focus();return;}
+  if(!f.tier.value){f.tier.focus();return;}
+  if(!f.consent.checked){f.consent.focus();return;}
+  var data={};new FormData(f).forEach(function(v,k){data[k]=v;});data.consent='true';
+  if(CRM_WEBHOOK_URL.indexOf('PEGA_AQUI')===-1){fetch(CRM_WEBHOOK_URL,{method:'POST',mode:'no-cors',body:new URLSearchParams(data)});}
+  track('lead_submit',{source:'membresias_quote',tier:f.tier.value});
+  qf.style.display='none';document.getElementById('quoteOk').style.display='block';
+});
+(function(){var bar=document.getElementById('cookie');function setC(g){try{if(window.gtag)gtag('consent','update',{ad_storage:g?'granted':'denied',analytics_storage:g?'granted':'denied',ad_user_data:g?'granted':'denied',ad_personalization:g?'granted':'denied'});}catch(e){}bar.classList.remove('show');}if(!window.__greConsent)bar.classList.add('show');document.getElementById('cookieAccept').onclick=function(){window.__greConsent='granted';setC(true);track('consent_accept');};document.getElementById('cookieReject').onclick=function(){window.__greConsent='denied';setC(false);};})();
+</script>
+<script>if("serviceWorker" in navigator){addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){});});}</script><script src="assets/gre-wa.js"></script><script src="assets/gre-motion.js" defer></script></body>
+</html>
